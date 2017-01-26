@@ -1,0 +1,1 @@
+This is the principal repository for work of the Holy Cross Free Latin and Greek project on Latin texts.  As we begin work, we're keeping documentation in this wiki.
