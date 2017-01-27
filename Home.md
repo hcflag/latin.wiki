@@ -4,4 +4,4 @@ This is the principal repository for work on Latin texts of the Holy Cross Free 
 - [sources of data](Sources)
 - [data formats](Data-formats)
 
-In addition, we are maintaining a narrative log of our work, linked from this page
+In addition, we are maintaining a narrative log of our work, linked from [this page](Work-log).
