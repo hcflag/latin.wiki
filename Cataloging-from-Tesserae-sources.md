@@ -1,4 +1,4 @@
-The Tesserae project has a list of sources with useful information about sources [here](http://tesserae.caset.buffalo.edu/sources.php).  We have copied that page as a tab-delimited file as `cataloging/tesserae_catalog_page.tsv`.
+The Tesserae project has a useful list with information about the sources for its digital editions [here](http://tesserae.caset.buffalo.edu/sources.php).  We have copied that page as a tab-delimited file as `cataloging/tesserae_catalog_page.tsv`.
 
 The list is not quite identical to the works cited in the `texts` directory of the [Tesserae github repository](https://github.com/tesserae/tesserae).
 
