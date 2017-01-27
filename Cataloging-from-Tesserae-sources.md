@@ -8,5 +8,6 @@ The miracle of regular expressions and *nix I/O redirection yields a catalog of 
 
 This list is checked in to the `cataloging` directory.  280 unique strings are used to identify works in the Tesserae data sets.  
 
-We are beginning by mapping both the human-readable catalog information in `tesserae_catalog_page.tsv` and the abbreviations used in the tesserae data files to CTS URNs.  This mapping is in the file `catalog_from_tesserae.csv`.
+We are beginning by mapping both the human-readable catalog information in `tesserae_catalog_page.tsv` and the abbreviations used in the tesserae data files to CTS URNs.  This mapping is in the file `catalog_from_tesserae.csv`.  For identifying works in Latin, we are beginning with the URN catalog from the Perseus project, checked in to this repository as `perseus_works_catalog.xml`.
+
 
