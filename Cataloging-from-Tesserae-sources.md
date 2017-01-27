@@ -1,4 +1,4 @@
-The Tesserae project has a list of sources with useful information about sources [here](http://tesserae.caset.buffalo.edu/sources.php).
+The Tesserae project has a list of sources with useful information about sources [here](http://tesserae.caset.buffalo.edu/sources.php).  We have copied that page as a tab-delimited file as `cataloging/tesserae_catalog_page.tsv`.
 
 The list is not quite identical to the works cited in the `texts` directory of the [Tesserae github repository](https://github.com/tesserae/tesserae).
 
@@ -6,4 +6,7 @@ The miracle of regular expressions and *nix I/O redirection yields a catalog of 
 
     cut -f1 -d'>' *tess | perl -pe 's/[ \t][^ \t]+$/\n/' - | perl -pe 's/<//' - | sort | uniq > tesserae_gh_works.txt
 
-This list is checked in to the `cataloging` directory.
+This list is checked in to the `cataloging` directory.  280 unique strings are used to identify works in the Tesserae data sets.  
+
+We are beginning by mapping both the human-readable catalog information in `tesserae_catalog_page.tsv` and the abbreviations used in the tesserae data files to CTS URNs.
+
