@@ -1,8 +1,6 @@
-The Tesserae project has a useful list with information about the sources for its digital editions [here](http://tesserae.caset.buffalo.edu/sources.php).  We have copied that page as a tab-delimited file as `cataloging/tesserae_catalog_page.tsv`.
+The Tesserae project has a useful list with information about the sources for its digital editions [here](http://tesserae.caset.buffalo.edu/sources.php).  We have copied that page as a tab-delimited file as `cataloging/tesserae_catalog_page.tsv`.  The list does not include the short identifiers used to identify passages in the [Tesserae github repository](https://github.com/tesserae/tesserae).
 
-The list is not quite identical to the works cited in the `texts` directory of the [Tesserae github repository](https://github.com/tesserae/tesserae).
-
-The miracle of regular expressions (especially in their perl form) and *nix I/O redirection yields a catalog of unique titles from this incantation:
+The miracle of regular expressions (especially in their perl form) and *nix I/O redirection generates a list of unique strings used in the `texts` directory from this incantation:
 
     cut -f1 -d'>' *tess | perl -pe 's/[ \t][^ \t]+$/\n/' - | perl -pe 's/<//' - | sort | uniq > tesserae_gh_works.txt
 
