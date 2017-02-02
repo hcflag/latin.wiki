@@ -8,6 +8,17 @@
 
 ##Cataloged but not yet citable
 - Ammianus Marcellinus, *Rerum Gestatrum* `urn:cts:latinLit:stoa0023.stoa001:`
+- Cicero, *Academica*, `urn:cts:latinLit:phi0474.phi045:`
+- Cicero, *Brutus*, `urn:cts:latinLit:phi0474.phi059:`
+- Cicero, *Cum populo gratias egit*, `urn:cts:latinLit:phi0474.phi019:`
+- Cicero, *De Amicitia*, `urn:cts:latinLit:phi0474.phi052:`
+- Cicero, *De Divinatione*, `urn:cts:latinLit:phi0474.phi053:`
+- Cicero, *De Fato*, `urn:cts:latinLit:phi0474.phi054:`
+- Cicero, *De Finibus Bonorum et Malorum*, `urn:cts:latinLit:phi0474.phi048:`
+- Cicero, *De Inventione*, `urn:cts:latinLit:phi0474.phi036:`
+- Cicero, *De Officiis*, `urn:cts:latinLit:phi0474.phi055:`
+- Cicero, *De Optimo Genere Oratorum*, `urn:cts:latinLit:phi0474.phi041:`
+- Cicero, *De Oratore*, `urn:cts:latinLit:phi0474.phi037:`
 - Claudianus, *De consulatu Stilichonis* `urn:cts:latinLit:stoa0089.stoa004:`
 - Claudianus, *Epithalamium de nuptiis Honorii Augusti* `urn:cts:latinLit:stoa0089.stoa006:`
 - Claudianus, *de Bello Gothico* `urn:cts:latinLit:stoa0089.stoa003:`
