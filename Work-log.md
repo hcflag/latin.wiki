@@ -19,4 +19,4 @@
 - Tacitus, *de Origine et Situ Germanorum Liber* `urn:cts:latinLit:phi1351.phi002:` 
 
 ##Editorial Questions
-- Are biographical lives to be cited as one collective work (e.g. Suetonius, *De Vita Caesarum*) or individually (e.g. Suetonius, *Vita Augusti*).
+- Are biographical lives from a single author to be cited as one collective work (e.g. Suetonius, *De Vita Caesarum*) or individually (e.g. Suetonius, *Vita Augusti*)?
