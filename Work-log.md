@@ -5,6 +5,7 @@
 ## Works we have made citable
 
 1. Sallust, *Catilina* `urn:cts:omar:phi0631.phi001.omar:`
+1. Sallust, *Iugurtha* `urn:cts:omar:phi0631.phi002.omar:`
 1. Tacitus, *Histories* `urn:cts:omar:phi1351.phi004.omar:`
 
 ##Cataloged but not yet citable
@@ -25,7 +26,6 @@
 - Claudianus, *de Bello Gothico* `urn:cts:latinLit:stoa0089.stoa003:`
 - Claudianus, *de raptu Proserpinae* `urn:cts:latinLit:stoa0089.stoa005:`
 - Caesar, *De Bello Gallico* `urn:cts:latinLit:phi0448.phi001:`
-- Sallust, *Iugurtha* `urn:cts:latinLit:phi0631.phi002:`
 - Tacitus, *Dialogus de Oratoribus* `urn:cts:latinLit:phi1351.phi003:`
 - Tacitus, *de Origine et Situ Germanorum Liber* `urn:cts:latinLit:phi1351.phi002:` 
 
