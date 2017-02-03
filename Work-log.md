@@ -4,8 +4,8 @@
 
 ## Works we have made citable
 
-- Sallust, *Catilina* `urn:cts:omar:phi0631.phi001.omar:`
-- Tacitus, *Histories* `urn:cts:omar:phi1351.phi004.omar:`
+1. Sallust, *Catilina* `urn:cts:omar:phi0631.phi001.omar:`
+1. Tacitus, *Histories* `urn:cts:omar:phi1351.phi004.omar:`
 
 ##Cataloged but not yet citable
 - Ammianus Marcellinus, *Rerum Gestatrum* `urn:cts:latinLit:stoa0023.stoa001:`
