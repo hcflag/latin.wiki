@@ -74,12 +74,11 @@
 ##Works Not in Perseus Catalog but in Tesserae
 - Bede, *Historiam ecclesiasticam gentis Anglorum*
 - Cicero, *Divinatio in C. Verrem*
-- Cicero, *Epistulae ad Familiares*
 
 
 ##Two Separate Works Listed as a Single Work in catalog_from_tesserae.csv
 - Cicero, *De lege agraria contra Rullum* ; appears to list Cicero's *De lege agraia* and *Contra Rullum* as if it were one work.
-- Cicero, *Paradoxa stoicorum ad M. Brutum*; appears to list Cicero's *Paradox stoicorum* and *ad M. Brutum* as if it were one work.
+- Cicero, *Paradoxa stoicorum ad M. Brutum*; appears to list Cicero's *Paradox stoicorum* and *ad M. Brutum* as if it were one work. *Letters to and from Brutus* (presumably referring to *ad M. Brutum) appears however as a separate entry.
 
 ##Possible Repeats in catalog_from_tesserae.csv
 - Cicero, *Cum populo gratias egit* and Cicero, *reditum in senatu* appear to refer to the same work.
