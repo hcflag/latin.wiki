@@ -82,8 +82,8 @@
 - Cicero, *Paradoxa stoicorum ad M. Brutum*; appears to list Cicero's *Paradox stoicorum* and *ad M. Brutum* as if it were one work.
 
 ##Possible Repeats in catalog_from_tesserae.csv
--Cicero, *Cum populo gratias egit* and Cicero, *reditum in senatu* appear to refer to the same work.
--Cicero, *Pro C. Rabiro perduellionis reo*; two identical entries 
+- Cicero, *Cum populo gratias egit* and Cicero, *reditum in senatu* appear to refer to the same work.
+- Cicero, *Pro C. Rabiro perduellionis reo*; two identical entries 
 
 
 ##Editorial Questions
