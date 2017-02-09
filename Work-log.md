@@ -16,7 +16,7 @@
 - Ammianus Marcellinus, *Rerum Gestatrum* `urn:cts:latinLit:stoa0023.stoa001:`
 - Cicero, *Academica*, `urn:cts:latinLit:phi0474.phi045:`
 - Cicero, *Brutus*, `urn:cts:latinLit:phi0474.phi059:`
-- Cicero, *C*, `urn:cts:latinLit:phi0474.phi019:`
+- Cicero, *Cum populo gratias egit*, `urn:cts:latinLit:phi0474.phi018:`
 - Cicero, *De Amicitia*, `urn:cts:latinLit:phi0474.phi052:`
 - Cicero, *De Divinatione*, `urn:cts:latinLit:phi0474.phi053:`
 - Cicero, *De Fato*, `urn:cts:latinLit:phi0474.phi054:`
@@ -33,6 +33,7 @@
 - Cicero, *De imperio Cn. Pompei*, `urn:cts:latinLit:phi0474.phi009:`
 - Cicero, *De provinciis consularibus*, `urn:cts:latinLit:phi0474.phi025:`
 - Cicero, *Divinatio in Q. Caecilius*, `urn:cts:latinLit:phi0474.phi004:`
+- Cicero, *Against Verres*, `urn:cts:latinLit:phi0474.phi005:`
 - Cicero, *Epistulae ad Familiares*, `urn:cts:latinLit:phi0474.phi056:`
 - Cicero, *In Catilinam*, `urn:cts:latinLit:phi0474.phi013:`
 - Cicero, *In L. Pisonem*, `urn:cts:latinLit:phi0474.phi027:`
@@ -42,6 +43,7 @@
 - Cicero, *Letters to and from Quintus*, `urn:cts:latinLit:phi0474.phi059:`
 - Cicero, *Lucullus*, `urn:cts:latinLit:phi0474.phi046:`
 - Cicero, *Orator*, `urn:cts:latinLit:phi0474.phi040:`
+- Cicero, *Paradoxa stoicorum ad M. Brutum*, `urn:cts:latinLit:phi0474.phi047:`
 - Cicero, *Philippicae*, `urn:cts:latinLit:phi0474.phi035:`
 - Cicero, *Post reditum in senatu*, `urn:cts:latinLit:phi0474.phi019:`
 - Cicero, *Pro A. Caecina*, `urn:cts:latinLit:phi0474.phi008:`
@@ -73,15 +75,8 @@
 
 ##Works Not in Perseus Catalog but in Tesserae
 - Bede, *Historiam ecclesiasticam gentis Anglorum*
-- Cicero, *Divinatio in C. Verrem*
-
-
-##Two Separate Works Listed as a Single Work in catalog_from_tesserae.csv
-- Cicero, *De lege agraria contra Rullum* ; appears to list Cicero's *De lege agraia* and *Contra Rullum* as if it were one work.
-- Cicero, *Paradoxa stoicorum ad M. Brutum*; appears to list Cicero's *Paradox stoicorum* and *ad M. Brutum* as if it were one work. *Letters to and from Brutus* (presumably referring to *ad M. Brutum) appears however as a separate entry.
 
 ##Possible Repeats in catalog_from_tesserae.csv
-- Cicero, *Cum populo gratias egit* and Cicero, *reditum in senatu* appear to refer to the same work.
 - Cicero, *Pro C. Rabiro perduellionis reo*; two identical entries 
 
 
