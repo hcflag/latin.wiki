@@ -14,6 +14,10 @@
 
 ##Cataloged but not yet citable
 - Ammianus Marcellinus, *Rerum Gestatrum* `urn:cts:latinLit:stoa0023.stoa001:`
+- Apuleius, *Flordia*, `urn:cts:latinLit:phi1212.phi003:`
+- Apuleius, *Metamorphoses*, `urn:cts:latinLit:phi1212.phi002:`
+- Apuleius, *Apologia*, `urn:cts:latinLit:phi1212.phi001:`
+- Caesar Augustus, *Res Gestae Divi Augusti*, `urn:cts:latinLit:phi1221.phi007:`
 - Cicero, *Academica*, `urn:cts:latinLit:phi0474.phi045:`
 - Cicero, *Brutus*, `urn:cts:latinLit:phi0474.phi059:`
 - Cicero, *Cum populo gratias egit*, `urn:cts:latinLit:phi0474.phi018:`
@@ -71,6 +75,10 @@
 - Claudianus, *Epithalamium de nuptiis Honorii Augusti* `urn:cts:latinLit:stoa0089.stoa006:`
 - Claudianus, *de Bello Gothico* `urn:cts:latinLit:stoa0089.stoa003:`
 - Claudianus, *de raptu Proserpinae* `urn:cts:latinLit:stoa0089.stoa005:`
+- Curtius Rufus, *Historiae Alexandri Magni*, `urn:cts:latinLit:phi0860.phi001:`
+- Pliny the Elder, *Naturalis Historia*, `urn:cts:latinLit:phi0978.phi001:`
+- Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
+- Valerius Maximus, *Facta et Dicta Memorabilia*, `urn:cts:latinLit:phi1038.phi001:`
 
 
 ##Works Not in Perseus Catalog but in Tesserae
