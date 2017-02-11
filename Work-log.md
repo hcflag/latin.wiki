@@ -101,7 +101,7 @@
 - Seneca, *Ad Lucilium Epistulae Morales*, `urn:cts:latinLit:phi1017.phi015:`
 - Seneca, *Agamemnon*, `urn:cts:latinLit:phi1017.phi007:`
 - Seneca, *Apocolocyntosis*, `urn:cts:latinLit:phi1017.phi011:`
-- Seneca, * De Beneficiis*, `urn:cts:latinLit:phi1017.phi013:`
+- Seneca, *De Beneficiis*, `urn:cts:latinLit:phi1017.phi013:`
 - Seneca, *De Clementia*, `urn:cts:latinLit:phi1017.phi014:`
 - Seneca, *Hercules Furens*, `urn:cts:latinLit:phi1017.phi001:`
 - Seneca, *Hercules Oetaeus*, `urn:cts:latinLit:phi1017.phi009:`
