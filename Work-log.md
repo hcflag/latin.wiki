@@ -148,4 +148,4 @@
 
 
 ##Editorial Decisions
-- Biographical lives (Nepos, *Vitae*; Suetonius, Scriptores Historiae Augustae, *Historia Augustua*; *De Vita Caesarum*;) will be treated as a single, collective work as opposed to citing individual lives separably.  
+- Biographical lives (Nepos, *Vitae*; Scriptores Historiae Augustae, *Historia Augustua*; Suetonius,*De Vita Caesarum*;) will be treated as a single, collective work as opposed to citing individual lives separably.  
