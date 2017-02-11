@@ -75,10 +75,37 @@
 - Claudianus, *Epithalamium de nuptiis Honorii Augusti* `urn:cts:latinLit:stoa0089.stoa006:`
 - Claudianus, *de Bello Gothico* `urn:cts:latinLit:stoa0089.stoa003:`
 - Claudianus, *de raptu Proserpinae* `urn:cts:latinLit:stoa0089.stoa005:`
+- Cornelius Nepos, *Vitae* `urn:cts:latinLit:phi0588.phi001:`
 - Curtius Rufus, *Historiae Alexandri Magni*, `urn:cts:latinLit:phi0860.phi001:`
 - Pliny the Elder, *Naturalis Historia*, `urn:cts:latinLit:phi0978.phi001:`
 - Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
+- Plautus, *Amphitruo*, `urn:cts:latinLit:phi0119.phi001:`
+- Plautus, *Asinaria*, `urn:cts:latinLit:phi0119.phi002:`
+- Plautus, *Aulularia*, `urn:cts:latinLit:phi0119.phi003:`
+- Plautus, *Bacchides*, `urn:cts:latinLit:phi0119.phi004:`
+- Plautus, *Captivi*, `urn:cts:latinLit:phi0119.phi005:`
+- Plautus, *Casina*, `urn:cts:latinLit:phi0119.phi006:`
+- Plautus, *Cistellaria*, `urn:cts:latinLit:phi0119.phi007:`
+- Plautus, *Curculio*, `urn:cts:latinLit:phi0119.phi008:`
+- Plautus, *Epidicus*, `urn:cts:latinLit:phi0119.phi009:`
+- Plautus, *Menaechmi*, `urn:cts:latinLit:phi0119.phi010:`
+- Plautus, *Mercator*, `urn:cts:latinLit:phi0119.phi011:`
+- Plautus, *Miles Gloriosus*, `urn:cts:latinLit:phi0119.phi012:`
+- Plautus, *Mostellaria*, `urn:cts:latinLit:phi0119.phi013:`
+- Plautus, *Persa*, `urn:cts:latinLit:phi0119.phi014:`
+- Plautus, *Poenulus*, `urn:cts:latinLit:phi0119.phi015:`
+- Plautus, *Rudens*, `urn:cts:latinLit:phi0119.phi017:`
+- Plautus, *Stichus*, `urn:cts:latinLit:phi0119.phi018:`
+- Plautus, *Trinummus*, `urn:cts:latinLit:phi0119.phi019:`
+- Plautus, *Truculentus*, `urn:cts:latinLit:phi0119.phi020:`
+
+- Seneca
+- Seneca Elder
+- Scriptores
+- Suetonious
 - Valerius Maximus, *Facta et Dicta Memorabilia*, `urn:cts:latinLit:phi1038.phi001:`
+- Vitruvius Pollio
+- Quintillian 
 
 
 ##Works Not in Perseus Catalog but in Tesserae
