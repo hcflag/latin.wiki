@@ -98,22 +98,54 @@
 - Plautus, *Stichus*, `urn:cts:latinLit:phi0119.phi018:`
 - Plautus, *Trinummus*, `urn:cts:latinLit:phi0119.phi019:`
 - Plautus, *Truculentus*, `urn:cts:latinLit:phi0119.phi020:`
-
-- Seneca
-- Seneca Elder
-- Scriptores
-- Suetonious
+- Seneca, *Ad Lucilium Epistulae Morales*, `urn:cts:latinLit:phi1017.phi015:`
+- Seneca, *Agamemnon*, `urn:cts:latinLit:phi1017.phi007:`
+- Seneca, *Apocolocyntosis*, `urn:cts:latinLit:phi1017.phi011:`
+- Seneca, * De Beneficiis*, `urn:cts:latinLit:phi1017.phi013:`
+- Seneca, *De Clementia*, `urn:cts:latinLit:phi1017.phi014:`
+- Seneca, *Hercules Furens*, `urn:cts:latinLit:phi1017.phi001:`
+- Seneca, *Hercules Oetaeus*, `urn:cts:latinLit:phi1017.phi009:`
+- Seneca, *Medea*, `urn:cts:latinLit:phi1017.phi004:`
+- Seneca, *Oedipus*, `urn:cts:latinLit:phi1017.phi006:`
+- Seneca, *Phaedra*, `urn:cts:latinLit:phi1017.phi005:`
+- Seneca, *Phoenissae*, `urn:cts:latinLit:phi1017.phi003:`
+- Seneca, *Thyestes*, `urn:cts:latinLit:phi1017.phi008:`
+- Seneca, *Troades*, `urn:cts:latinLit:phi1017.phi002:`
+- Seneca the Elder, *Controversiae*, `urn:cts:latinLit:phi1014.phi001:`
+- Seneca the Elder, *Excerpta Controversiae*, `urn:cts:latinLit:phi1014.phi002:`
+- Seneca the Elder, *Fragmenta*, `urn:cts:latinLit:phi1014.phi004:`
+- Seneca the Elder, *Suasoriae*, `urn:cts:latinLit:phi1014.phi003:`
+- Scriptores Historiae Augustae, *Historia Augustua*, `urn:cts:latinLit:phi2331.phi001:`
+- Suetonius, *De Vita Caesarum*, `urn:cts:latinLit:phi1348.phi001:`
 - Valerius Maximus, *Facta et Dicta Memorabilia*, `urn:cts:latinLit:phi1038.phi001:`
-- Vitruvius Pollio
-- Quintillian 
+- Vitruvius Pollio, *De Architectura*, `urn:cts:latinLit:phi1056.phi001:`
+- Quintilian, *Institutio Oratoria*, `urn:cts:latinLit:phi1002.phi001:`
 
 
 ##Works Not in Perseus Catalog but in Tesserae
 - Bede, *Historiam ecclesiasticam gentis Anglorum*
+- Pseudo-Quintilian, *Major Declamations*
+- Q. Cicero, *Essay on Running for Consul*
 
 ##Possible Repeats in catalog_from_tesserae.csv
 - Cicero, *Pro C. Rabiro perduellionis reo*; two identical entries 
 
+##Odd urn citations found in Perseus catalog
+- Seneca, *De Brevitate Vitae*, `urn:cts:latinLit:stoa0255.stoa004:`
+- Seneca, *De Consolatione ad Helvium*, `urn:cts:latinLit:stoa0255.stoa006:`
+- Seneca, *De Consolatione ad Marciam*, `urn:cts:latinLit:stoa0255.stoa007:`
+- Seneca, *De Consolatione ad Polybium*, `urn:cts:latinLit:stoa0255.stoa008:`
+- Seneca, *De Constantia*, `urn:cts:latinLit:stoa0255.stoa009:`
+- Seneca, *De Ira*, `urn:cts:latinLit:stoa0255.stoa010:`
+- Seneca, *De Otio*, `urn:cts:latinLit:stoa0255.stoa011:`
+- Seneca, *De Providentia*, `urn:cts:latinLit:stoa0255.stoa012:`
+- Seneca, *De Tranquillitate Animi*, `urn:cts:latinLit:stoa0255.stoa013:`
+- Seneca, *De Vita Beata*, `urn:cts:latinLit:stoa0255.stoa014:`
+
 
 ##Editorial Questions
-- Are biographical lives from a the same author to be cited as one collective work (e.g. Suetonius, *De Vita Caesarum*) or individually (e.g. Suetonius, *Vita Augusti*)?
+- Who are we to attribute *Octavia* to? Perseus and Tesserae list as a work of Seneca, however, there is a significant doubt among scholars that he was the actual author. 
+
+
+##Editorial Decisions
+- Biographical lives (Nepos, *Vitae*; Suetonius, Scriptores Historiae Augustae, *Historia Augustua*; *De Vita Caesarum*;) will be treated as a single, collective work as opposed to citing individual lives separably.  
