@@ -76,7 +76,6 @@
 - Claudianus, *Epithalamium de nuptiis Honorii Augusti* `urn:cts:latinLit:stoa0089.stoa006:`
 - Claudianus, *de Bello Gothico* `urn:cts:latinLit:stoa0089.stoa003:`
 - Claudianus, *de raptu Proserpinae* `urn:cts:latinLit:stoa0089.stoa005:`
-- Cornelius Nepos, *Vitae* `urn:cts:latinLit:phi0588.phi001:`
 - Curtius Rufus, *Historiae Alexandri Magni*, `urn:cts:latinLit:phi0860.phi001:`
 - Florus, *Epitome Rerum Romanorum*, `urn:cts:latinLit:phi1242.phi001:`
 - Gellius, *Attic Nights*, `urn:cts:latinLit:phi1254.phi001:`
