@@ -77,6 +77,7 @@
 - Claudianus, *de raptu Proserpinae* `urn:cts:latinLit:stoa0089.stoa005:`
 - Cornelius Nepos, *Vitae* `urn:cts:latinLit:phi0588.phi001:`
 - Curtius Rufus, *Historiae Alexandri Magni*, `urn:cts:latinLit:phi0860.phi001:`
+- Gellius
 - Pliny the Elder, *Naturalis Historia*, `urn:cts:latinLit:phi0978.phi001:`
 - Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
 - Plautus, *Amphitruo*, `urn:cts:latinLit:phi0119.phi001:`
@@ -131,6 +132,7 @@
 - Cicero, *Pro C. Rabiro perduellionis reo*; two identical entries 
 
 ##Odd urn citations found in Perseus catalog
+- Boethius
 - Seneca, *De Brevitate Vitae*, `urn:cts:latinLit:stoa0255.stoa004:`
 - Seneca, *De Consolatione ad Helvium*, `urn:cts:latinLit:stoa0255.stoa006:`
 - Seneca, *De Consolatione ad Marciam*, `urn:cts:latinLit:stoa0255.stoa007:`
