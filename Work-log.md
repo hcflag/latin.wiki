@@ -18,6 +18,7 @@
 - Apuleius, *Metamorphoses*, `urn:cts:latinLit:phi1212.phi002:`
 - Apuleius, *Apologia*, `urn:cts:latinLit:phi1212.phi001:`
 - Caesar Augustus, *Res Gestae Divi Augusti*, `urn:cts:latinLit:phi1221.phi007:`
+- Catullus, *Carmina*, `urn:cts:latinLit:phi0472.phi001:`
 - Cicero, *Academica*, `urn:cts:latinLit:phi0474.phi045:`
 - Cicero, *Brutus*, `urn:cts:latinLit:phi0474.phi059:`
 - Cicero, *Cum populo gratias egit*, `urn:cts:latinLit:phi0474.phi018:`
@@ -77,7 +78,25 @@
 - Claudianus, *de raptu Proserpinae* `urn:cts:latinLit:stoa0089.stoa005:`
 - Cornelius Nepos, *Vitae* `urn:cts:latinLit:phi0588.phi001:`
 - Curtius Rufus, *Historiae Alexandri Magni*, `urn:cts:latinLit:phi0860.phi001:`
-- Gellius
+- Florus, *Epitome Rerum Romanorum*, `urn:cts:latinLit:phi1242.phi001:`
+- Gellius, *Attic Nights*, `urn:cts:latinLit:phi1254.phi001:`
+- Horace, *Arts Poetica*, `urn:cts:latinLit:phi0893.phi006:`
+- Horace, *Carmen Saeculare*, `urn:cts:latinLit:phi0893.phi002:`
+- Horace, *Epistles*, `urn:cts:latinLit:phi0893.phi005:`
+- Horace, *Epodes*, `urn:cts:latinLit:phi0893.phi003:`
+- Horace, *Odes*, `urn:cts:latinLit:phi0893.phi001:`
+- Horace, *Satires*, `urn:cts:latinLit:phi0893.phi004:`
+- Juvenal, *Satires*, `urn:cts:latinLit:phi1276.phi001:`
+- Lucan, *Pharsalia*, `urn:cts:latinLit:phi0917.phi001:`
+- Nepos, *Viae*, `urn:cts:latinLit:phi0588.phi001:`
+- Ovid, *Amores*, `urn:cts:latinLit:phi0959.phi001:`
+- Ovid, *Ars Amatoria*, `urn:cts:latinLit:phi0959.phi004:`
+- Ovid, *Ex Ponto*, `urn:cts:latinLit:phi0959.phi009:`
+- Ovid, *Fasti*, `urn:cts:latinLit:phi0959.phi007:`
+- Ovid, *Medicamina Faciei Femineae*, `urn:cts:latinLit:phi0959.phi003:`
+- Ovid, *Metamorphoses*, `urn:cts:latinLit:phi0959.phi006:`
+- Ovid, *Remedia Amoris*, `urn:cts:latinLit:phi0959.phi005:`
+- Ovid, *Tristia*, `urn:cts:latinLit:phi0959.phi008:`
 - Pliny the Elder, *Naturalis Historia*, `urn:cts:latinLit:phi0978.phi001:`
 - Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
 - Plautus, *Amphitruo*, `urn:cts:latinLit:phi0119.phi001:`
@@ -99,6 +118,7 @@
 - Plautus, *Stichus*, `urn:cts:latinLit:phi0119.phi018:`
 - Plautus, *Trinummus*, `urn:cts:latinLit:phi0119.phi019:`
 - Plautus, *Truculentus*, `urn:cts:latinLit:phi0119.phi020:`
+- Quintilian, *Institutio Oratoria*, `urn:cts:latinLit:phi1002.phi001:`
 - Seneca, *Ad Lucilium Epistulae Morales*, `urn:cts:latinLit:phi1017.phi015:`
 - Seneca, *Agamemnon*, `urn:cts:latinLit:phi1017.phi007:`
 - Seneca, *Apocolocyntosis*, `urn:cts:latinLit:phi1017.phi011:`
@@ -120,11 +140,14 @@
 - Suetonius, *De Vita Caesarum*, `urn:cts:latinLit:phi1348.phi001:`
 - Valerius Maximus, *Facta et Dicta Memorabilia*, `urn:cts:latinLit:phi1038.phi001:`
 - Vitruvius Pollio, *De Architectura*, `urn:cts:latinLit:phi1056.phi001:`
-- Quintilian, *Institutio Oratoria*, `urn:cts:latinLit:phi1002.phi001:`
+- Vergil, *Aeneid*, `urn:cts:latinLit:phi0690.phi003:`
+- Vergil, *Eclogues*, `urn:cts:latinLit:phi0690.phi001:`
+- Vergil, *Georgics*, `urn:cts:latinLit:phi0690.phi002:`
 
 
 ##Works Not in Perseus Catalog but in Tesserae
 - Bede, *Historiam ecclesiasticam gentis Anglorum*
+- Ovid, *Heroides*
 - Pseudo-Quintilian, *Major Declamations*
 - Q. Cicero, *Essay on Running for Consul*
 
@@ -132,7 +155,11 @@
 - Cicero, *Pro C. Rabiro perduellionis reo*; two identical entries 
 
 ##Odd urn citations found in Perseus catalog
-- Boethius
+- Boethius, *Consolatio Philosophiae*, `urn:cts:latinLit:stoa0058.stoa001:`
+- Boethius, *Liber De Persona et Duabus Naturis Contra Eutychen Et Nestorium*, `urn:cts:latinLit:stoa0058.stoa023:`
+- Boethius, *Quomodo Substantiae in Eo Quod Sint Bonae Sint Cum Non Sint Substanialia Bona*, `urn:cts:latinLit:stoa0058.stoa003:`
+- Boethius, *Quomodo Trinitas Unus Deus Ac Non Tres Dii (De Trinitate)*, `urn:cts:latinLit:stoa0058.stoa025:`
+- Boethius, *Utrum Pater Et Filius Ac Spiritus Sanctus De Divinitate Substantiali ter Praedicentur Liber*, `urn:cts:latinLit:stoa0058.stoa028:`
 - Seneca, *De Brevitate Vitae*, `urn:cts:latinLit:stoa0255.stoa004:`
 - Seneca, *De Consolatione ad Helvium*, `urn:cts:latinLit:stoa0255.stoa006:`
 - Seneca, *De Consolatione ad Marciam*, `urn:cts:latinLit:stoa0255.stoa007:`
