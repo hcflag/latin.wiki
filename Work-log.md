@@ -19,6 +19,7 @@
 - Apuleius, *Apologia*, `urn:cts:latinLit:phi1212.phi001:`
 - Caesar Augustus, *Res Gestae Divi Augusti*, `urn:cts:latinLit:phi1221.phi007:`
 - Catullus, *Carmina*, `urn:cts:latinLit:phi0472.phi001:`
+- Celsus, *De Medicina*, `urn:cts:latinLit:phi0836.phi002`
 - Cicero, *Academica*, `urn:cts:latinLit:phi0474.phi045:`
 - Cicero, *Brutus*, `urn:cts:latinLit:phi0474.phi059:`
 - Cicero, *Cum populo gratias egit*, `urn:cts:latinLit:phi0474.phi018:`
