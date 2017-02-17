@@ -154,6 +154,29 @@
 - Cicero, *Pro C. Rabiro perduellionis reo*; two identical entries 
 
 ##Odd urn citations found in Perseus catalog
+- Augustine, *Epistulae. Selections*, `urn:cts:latinLit:stoa0040.stoa0011:`
+- Ausonius, *Ausonii Burdigalensis Vasatis Gratiarum Actio Ad Grati Angratianum Imperatorem Pro Consulatu*, `urn:cts:latinLit:stoa0045.stoa014:`
+- Ausonius, *Ausonii de XII Caesaribus per Suetonium Tranquillum scriptis*, `urn:cts:latinLit:stoa0045.stoa002:`
+- Ausonius, *Cento Nuptialis*, `urn:cts:latinLit:stoa0045.stoa003:`
+- Ausonius, *Commemoratio professorum Burdigalensium*, `urn:cts:latinLit:stoa0045.stoa004:`
+- Ausonius, *Cupido cruciatur*, `urn:cts:latinLit:stoa0045.stoa005:`
+- Ausonius, *De Bissula*, `urn:cts:latinLit:stoa0045.stoa001:`
+- Ausonius, *De Herediolo*, `urn:cts:latinLit:stoa0045.stoa006:`
+- Ausonius, *Ephemeris*, `urn:cts:latinLit:stoa0045.stoa008:`
+- Ausonius, *Epicedion in Patrem*, `urn:cts:latinLit:stoa0045.stoa009:`
+- Ausonius, *Epigrammata Ausonii de diversis rebus*, `urn:cts:latinLit:stoa0045.stoa010:`
+- Ausonius, *Epistularum*, `urn:cts:latinLit:stoa0045.stoa011:`
+- Ausonius, *Epitaphia heroum qui bello Troico interfuerunt*, `urn:cts:latinLit:stoa0045.stoa012:`
+- Ausonius, *Fasti*, `urn:cts:latinLit:stoa0045.stoa017:`
+- Ausonius, *Griphus Ternarii numeri*, `urn:cts:latinLit:stoa0045.stoa015:`
+- Ausonius, *Ludus Septem Sapientum*, `urn:cts:latinLit:stoa0045.stoa018:`
+- Ausonius, *Mosella*, `urn:cts:latinLit:stoa0045.stoa019:`
+- Ausonius, *Oratio Consulis Ausonii Versibus Ropalicis*, `urn:cts:latinLit:stoa0045.stoa020:`
+- Ausonius, *Ordo Urbium Nobilium*, `urn:cts:latinLit:stoa0045.stoa021:`
+- Ausonius, *Parentalia*, `urn:cts:latinLit:stoa0045.stoa022:`
+- Ausonius, *Praefatiunculae*, `urn:cts:latinLit:stoa0045.stoa025:`
+- Ausonius, *Precationes*, `urn:cts:latinLit:stoa0045.stoa026:`
+- Ausonius, *Technopaegnion*, `urn:cts:latinLit:stoa0045.stoa028:`
 - Boethius, *Consolatio Philosophiae*, `urn:cts:latinLit:stoa0058.stoa001:`
 - Boethius, *Liber De Persona et Duabus Naturis Contra Eutychen Et Nestorium*, `urn:cts:latinLit:stoa0058.stoa023:`
 - Boethius, *Quomodo Substantiae in Eo Quod Sint Bonae Sint Cum Non Sint Substanialia Bona*, `urn:cts:latinLit:stoa0058.stoa003:`
