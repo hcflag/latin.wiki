@@ -118,6 +118,7 @@
 - Plautus, *Stichus*, `urn:cts:latinLit:phi0119.phi018:`
 - Plautus, *Trinummus*, `urn:cts:latinLit:phi0119.phi019:`
 - Plautus, *Truculentus*, `urn:cts:latinLit:phi0119.phi020:`
+- Propertius, *Elegies*, `urn:cts:latinLit:phi0620.phi001:`
 - Quintilian, *Institutio Oratoria*, `urn:cts:latinLit:phi1002.phi001:`
 - Seneca, *Ad Lucilium Epistulae Morales*, `urn:cts:latinLit:phi1017.phi015:`
 - Seneca, *Agamemnon*, `urn:cts:latinLit:phi1017.phi007:`
