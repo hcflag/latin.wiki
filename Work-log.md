@@ -8,6 +8,7 @@
 1. Caesar Augustus, *Res Gestae Divi Augusti*, `urn:cts:latinLit:phi1221.phi007;`
 1. Sallust, *Catilina* `urn:cts:omar:phi0631.phi001.omar:`
 1. Sallust, *Iugurtha* `urn:cts:omar:phi0631.phi002.omar:`
+1. Suetonius, *De Vita Caesarum*, `urn:cts:latinLit:phi1348.phi001:`
 1. Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
 1. Tacitus, *Histories* `urn:cts:omar:phi1351.phi004.omar:`
 1. Tacitus, *Dialogus de Oratoribus* `urn:cts:omar:phi1351.phi003.omar:`
@@ -177,7 +178,6 @@
 - Seneca the Elder, *Fragmenta*, `urn:cts:latinLit:phi1014.phi004:`
 - Seneca the Elder, *Suasoriae*, `urn:cts:latinLit:phi1014.phi003:`
 - Scriptores Historiae Augustae, *Historia Augustua*, `urn:cts:latinLit:phi2331.phi001:`
-- Suetonius, *De Vita Caesarum*, `urn:cts:latinLit:phi1348.phi001:`
 - Valerius Maximus, *Facta et Dicta Memorabilia*, `urn:cts:latinLit:phi1038.phi001:`
 - Vitruvius Pollio, *De Architectura*, `urn:cts:latinLit:phi1056.phi001:`
 - Vergil, *Aeneid*, `urn:cts:latinLit:phi0690.phi003:`
