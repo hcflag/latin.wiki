@@ -5,19 +5,47 @@
 ## Works we have made citable
 
 1. Caesar, *De Bello Gallico* `urn:cts:omar:phi0448.phi001.omar:`
+1. Caesar Augustus, *Res Gestae Divi Augusti*, `urn:cts:latinLit:phi1221.phi007.omar`
 1. Sallust, *Catilina* `urn:cts:omar:phi0631.phi001.omar:`
 1. Sallust, *Iugurtha* `urn:cts:omar:phi0631.phi002.omar:`
 1. Tacitus, *Histories* `urn:cts:omar:phi1351.phi004.omar:`
 1. Tacitus, *Dialogus de Oratoribus* `urn:cts:omar:phi1351.phi003.omar:`
-1. Tacitus, *de Origine et Situ Germanorum Liber* `urn:cts:omar:phi1351.phi002.omar:` 
-
+1. Tacitus, *de Origine et Situ Germanorum Liber* `urn:cts:omar:phi1351.phi002.omar:`
+ 
 
 ##Cataloged but not yet citable
 - Ammianus Marcellinus, *Rerum Gestatrum* `urn:cts:latinLit:stoa0023.stoa001:`
 - Apuleius, *Flordia*, `urn:cts:latinLit:phi1212.phi003:`
 - Apuleius, *Metamorphoses*, `urn:cts:latinLit:phi1212.phi002:`
 - Apuleius, *Apologia*, `urn:cts:latinLit:phi1212.phi001:`
-- Caesar Augustus, *Res Gestae Divi Augusti*, `urn:cts:latinLit:phi1221.phi007:`
+- Augustine, *Epistulae. Selections*, `urn:cts:latinLit:stoa0040.stoa0011:`
+- Ausonius, *Ausonii Burdigalensis Vasatis Gratiarum Actio Ad Grati Angratianum Imperatorem Pro Consulatu*, `urn:cts:latinLit:stoa0045.stoa014:`
+- Ausonius, *Ausonii de XII Caesaribus per Suetonium Tranquillum scriptis*, `urn:cts:latinLit:stoa0045.stoa002:`
+- Ausonius, *Cento Nuptialis*, `urn:cts:latinLit:stoa0045.stoa003:`
+- Ausonius, *Commemoratio professorum Burdigalensium*, `urn:cts:latinLit:stoa0045.stoa004:`
+- Ausonius, *Cupido cruciatur*, `urn:cts:latinLit:stoa0045.stoa005:`
+- Ausonius, *De Bissula*, `urn:cts:latinLit:stoa0045.stoa001:`
+- Ausonius, *De Herediolo*, `urn:cts:latinLit:stoa0045.stoa006:`
+- Ausonius, *Ephemeris*, `urn:cts:latinLit:stoa0045.stoa008:`
+- Ausonius, *Epicedion in Patrem*, `urn:cts:latinLit:stoa0045.stoa009:`
+- Ausonius, *Epigrammata Ausonii de diversis rebus*, `urn:cts:latinLit:stoa0045.stoa010:`
+- Ausonius, *Epistularum*, `urn:cts:latinLit:stoa0045.stoa011:`
+- Ausonius, *Epitaphia heroum qui bello Troico interfuerunt*, `urn:cts:latinLit:stoa0045.stoa012:`
+- Ausonius, *Fasti*, `urn:cts:latinLit:stoa0045.stoa017:`
+- Ausonius, *Griphus Ternarii numeri*, `urn:cts:latinLit:stoa0045.stoa015:`
+- Ausonius, *Ludus Septem Sapientum*, `urn:cts:latinLit:stoa0045.stoa018:`
+- Ausonius, *Mosella*, `urn:cts:latinLit:stoa0045.stoa019:`
+- Ausonius, *Oratio Consulis Ausonii Versibus Ropalicis*, `urn:cts:latinLit:stoa0045.stoa020:`
+- Ausonius, *Ordo Urbium Nobilium*, `urn:cts:latinLit:stoa0045.stoa021:`
+- Ausonius, *Parentalia*, `urn:cts:latinLit:stoa0045.stoa022:`
+- Ausonius, *Praefatiunculae*, `urn:cts:latinLit:stoa0045.stoa025:`
+- Ausonius, *Precationes*, `urn:cts:latinLit:stoa0045.stoa026:`
+- Ausonius, *Technopaegnion*, `urn:cts:latinLit:stoa0045.stoa028:`
+- Boethius, *Consolatio Philosophiae*, `urn:cts:latinLit:stoa0058.stoa001:`
+- Boethius, *Liber De Persona et Duabus Naturis Contra Eutychen Et Nestorium*, `urn:cts:latinLit:stoa0058.stoa023:`
+- Boethius, *Quomodo Substantiae in Eo Quod Sint Bonae Sint Cum Non Sint Substanialia Bona*, `urn:cts:latinLit:stoa0058.stoa003:`
+- Boethius, *Quomodo Trinitas Unus Deus Ac Non Tres Dii (De Trinitate)*, `urn:cts:latinLit:stoa0058.stoa025:`
+- Boethius, *Utrum Pater Et Filius Ac Spiritus Sanctus De Divinitate Substantiali ter Praedicentur Liber*, `urn:cts:latinLit:stoa0058.stoa028:`
 - Catullus, *Carmina*, `urn:cts:latinLit:phi0472.phi001:`
 - Celsus, *De Medicina*, `urn:cts:latinLit:phi0836.phi002`
 - Cicero, *Academica*, `urn:cts:latinLit:phi0474.phi045:`
@@ -133,6 +161,16 @@
 - Seneca, *Phoenissae*, `urn:cts:latinLit:phi1017.phi003:`
 - Seneca, *Thyestes*, `urn:cts:latinLit:phi1017.phi008:`
 - Seneca, *Troades*, `urn:cts:latinLit:phi1017.phi002:`
+- Seneca, *De Brevitate Vitae*, `urn:cts:latinLit:stoa0255.stoa004:`
+- Seneca, *De Consolatione ad Helvium*, `urn:cts:latinLit:stoa0255.stoa006:`
+- Seneca, *De Consolatione ad Marciam*, `urn:cts:latinLit:stoa0255.stoa007:`
+- Seneca, *De Consolatione ad Polybium*, `urn:cts:latinLit:stoa0255.stoa008:`
+- Seneca, *De Constantia*, `urn:cts:latinLit:stoa0255.stoa009:`
+- Seneca, *De Ira*, `urn:cts:latinLit:stoa0255.stoa010:`
+- Seneca, *De Otio*, `urn:cts:latinLit:stoa0255.stoa011:`
+- Seneca, *De Providentia*, `urn:cts:latinLit:stoa0255.stoa012:`
+- Seneca, *De Tranquillitate Animi*, `urn:cts:latinLit:stoa0255.stoa013:`
+- Seneca, *De Vita Beata*, `urn:cts:latinLit:stoa0255.stoa014:`
 - Seneca the Elder, *Controversiae*, `urn:cts:latinLit:phi1014.phi001:`
 - Seneca the Elder, *Excerpta Controversiae*, `urn:cts:latinLit:phi1014.phi002:`
 - Seneca the Elder, *Fragmenta*, `urn:cts:latinLit:phi1014.phi004:`
@@ -154,51 +192,6 @@
 
 ##Possible Repeats in catalog_from_tesserae.csv
 - Cicero, *Pro C. Rabiro perduellionis reo*; two identical entries 
-
-##Odd urn citations found in Perseus catalog
-- Augustine, *Epistulae. Selections*, `urn:cts:latinLit:stoa0040.stoa0011:`
-- Ausonius, *Ausonii Burdigalensis Vasatis Gratiarum Actio Ad Grati Angratianum Imperatorem Pro Consulatu*, `urn:cts:latinLit:stoa0045.stoa014:`
-- Ausonius, *Ausonii de XII Caesaribus per Suetonium Tranquillum scriptis*, `urn:cts:latinLit:stoa0045.stoa002:`
-- Ausonius, *Cento Nuptialis*, `urn:cts:latinLit:stoa0045.stoa003:`
-- Ausonius, *Commemoratio professorum Burdigalensium*, `urn:cts:latinLit:stoa0045.stoa004:`
-- Ausonius, *Cupido cruciatur*, `urn:cts:latinLit:stoa0045.stoa005:`
-- Ausonius, *De Bissula*, `urn:cts:latinLit:stoa0045.stoa001:`
-- Ausonius, *De Herediolo*, `urn:cts:latinLit:stoa0045.stoa006:`
-- Ausonius, *Ephemeris*, `urn:cts:latinLit:stoa0045.stoa008:`
-- Ausonius, *Epicedion in Patrem*, `urn:cts:latinLit:stoa0045.stoa009:`
-- Ausonius, *Epigrammata Ausonii de diversis rebus*, `urn:cts:latinLit:stoa0045.stoa010:`
-- Ausonius, *Epistularum*, `urn:cts:latinLit:stoa0045.stoa011:`
-- Ausonius, *Epitaphia heroum qui bello Troico interfuerunt*, `urn:cts:latinLit:stoa0045.stoa012:`
-- Ausonius, *Fasti*, `urn:cts:latinLit:stoa0045.stoa017:`
-- Ausonius, *Griphus Ternarii numeri*, `urn:cts:latinLit:stoa0045.stoa015:`
-- Ausonius, *Ludus Septem Sapientum*, `urn:cts:latinLit:stoa0045.stoa018:`
-- Ausonius, *Mosella*, `urn:cts:latinLit:stoa0045.stoa019:`
-- Ausonius, *Oratio Consulis Ausonii Versibus Ropalicis*, `urn:cts:latinLit:stoa0045.stoa020:`
-- Ausonius, *Ordo Urbium Nobilium*, `urn:cts:latinLit:stoa0045.stoa021:`
-- Ausonius, *Parentalia*, `urn:cts:latinLit:stoa0045.stoa022:`
-- Ausonius, *Praefatiunculae*, `urn:cts:latinLit:stoa0045.stoa025:`
-- Ausonius, *Precationes*, `urn:cts:latinLit:stoa0045.stoa026:`
-- Ausonius, *Technopaegnion*, `urn:cts:latinLit:stoa0045.stoa028:`
-- Boethius, *Consolatio Philosophiae*, `urn:cts:latinLit:stoa0058.stoa001:`
-- Boethius, *Liber De Persona et Duabus Naturis Contra Eutychen Et Nestorium*, `urn:cts:latinLit:stoa0058.stoa023:`
-- Boethius, *Quomodo Substantiae in Eo Quod Sint Bonae Sint Cum Non Sint Substanialia Bona*, `urn:cts:latinLit:stoa0058.stoa003:`
-- Boethius, *Quomodo Trinitas Unus Deus Ac Non Tres Dii (De Trinitate)*, `urn:cts:latinLit:stoa0058.stoa025:`
-- Boethius, *Utrum Pater Et Filius Ac Spiritus Sanctus De Divinitate Substantiali ter Praedicentur Liber*, `urn:cts:latinLit:stoa0058.stoa028:`
-- Seneca, *De Brevitate Vitae*, `urn:cts:latinLit:stoa0255.stoa004:`
-- Seneca, *De Consolatione ad Helvium*, `urn:cts:latinLit:stoa0255.stoa006:`
-- Seneca, *De Consolatione ad Marciam*, `urn:cts:latinLit:stoa0255.stoa007:`
-- Seneca, *De Consolatione ad Polybium*, `urn:cts:latinLit:stoa0255.stoa008:`
-- Seneca, *De Constantia*, `urn:cts:latinLit:stoa0255.stoa009:`
-- Seneca, *De Ira*, `urn:cts:latinLit:stoa0255.stoa010:`
-- Seneca, *De Otio*, `urn:cts:latinLit:stoa0255.stoa011:`
-- Seneca, *De Providentia*, `urn:cts:latinLit:stoa0255.stoa012:`
-- Seneca, *De Tranquillitate Animi*, `urn:cts:latinLit:stoa0255.stoa013:`
-- Seneca, *De Vita Beata*, `urn:cts:latinLit:stoa0255.stoa014:`
-
-
-##Editorial Questions
-- Who are we to attribute *Octavia* to? Perseus and Tesserae list as a work of Seneca, however, there is a significant doubt among scholars that he was the actual author. 
-
 
 ##Editorial Decisions
 - Biographical lives (Nepos, *Vitae*; Scriptores Historiae Augustae, *Historia Augustua*; Suetonius,*De Vita Caesarum*;) will be treated as a single, collective work as opposed to citing individual lives separably.  
