@@ -5,9 +5,10 @@
 ## Works we have made citable
 
 1. Caesar, *De Bello Gallico* `urn:cts:omar:phi0448.phi001.omar:`
-1. Caesar Augustus, *Res Gestae Divi Augusti*, `urn:cts:latinLit:phi1221.phi007.omar`
+1. Caesar Augustus, *Res Gestae Divi Augusti*, `urn:cts:latinLit:phi1221.phi007;`
 1. Sallust, *Catilina* `urn:cts:omar:phi0631.phi001.omar:`
 1. Sallust, *Iugurtha* `urn:cts:omar:phi0631.phi002.omar:`
+1. Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
 1. Tacitus, *Histories* `urn:cts:omar:phi1351.phi004.omar:`
 1. Tacitus, *Dialogus de Oratoribus* `urn:cts:omar:phi1351.phi003.omar:`
 1. Tacitus, *de Origine et Situ Germanorum Liber* `urn:cts:omar:phi1351.phi002.omar:`
@@ -126,7 +127,6 @@
 - Ovid, *Remedia Amoris*, `urn:cts:latinLit:phi0959.phi005:`
 - Ovid, *Tristia*, `urn:cts:latinLit:phi0959.phi008:`
 - Pliny the Elder, *Naturalis Historia*, `urn:cts:latinLit:phi0978.phi001:`
-- Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
 - Plautus, *Amphitruo*, `urn:cts:latinLit:phi0119.phi001:`
 - Plautus, *Asinaria*, `urn:cts:latinLit:phi0119.phi002:`
 - Plautus, *Aulularia*, `urn:cts:latinLit:phi0119.phi003:`
