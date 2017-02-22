@@ -10,6 +10,7 @@
 1. Sallust, *Iugurtha* `urn:cts:omar:phi0631.phi002.omar:`
 1. Suetonius, *De Vita Caesarum*, `urn:cts:latinLit:phi1348.phi001:`
 1. Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
+1. Seneca, *Apocolocyntosis*, `urn:cts:latinLit:phi1017.phi011:`
 1. Tacitus, *Histories* `urn:cts:omar:phi1351.phi004.omar:`
 1. Tacitus, *Dialogus de Oratoribus* `urn:cts:omar:phi1351.phi003.omar:`
 1. Tacitus, *de Origine et Situ Germanorum Liber* `urn:cts:omar:phi1351.phi002.omar:`
@@ -152,7 +153,6 @@
 - Quintilian, *Institutio Oratoria*, `urn:cts:latinLit:phi1002.phi001:`
 - Seneca, *Ad Lucilium Epistulae Morales*, `urn:cts:latinLit:phi1017.phi015:`
 - Seneca, *Agamemnon*, `urn:cts:latinLit:phi1017.phi007:`
-- Seneca, *Apocolocyntosis*, `urn:cts:latinLit:phi1017.phi011:`
 - Seneca, *De Beneficiis*, `urn:cts:latinLit:phi1017.phi013:`
 - Seneca, *De Clementia*, `urn:cts:latinLit:phi1017.phi014:`
 - Seneca, *Hercules Furens*, `urn:cts:latinLit:phi1017.phi001:`
