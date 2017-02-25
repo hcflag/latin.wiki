@@ -4,21 +4,22 @@
 
 ## Works we have made citable
 
+1. Ammianus Marcellinus, *Rerum Gestatrum* `urn:cts:latinLit:stoa0023.stoa001:`
 1. Caesar, *De Bello Gallico* `urn:cts:omar:phi0448.phi001.omar:`
+1. Livy, *Ab urbe condita*, `urn:cts:omar:phi0914.phi001:`
+1. Nepos, *Viae*, `urn:cts:latinLit:phi0588.phi001:`	
+1. Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
 1. Sallust, *Catilina* `urn:cts:omar:phi0631.phi001.omar:`
 1. Sallust, *Iugurtha* `urn:cts:omar:phi0631.phi002.omar:`
 1. Suetonius, *De Vita Caesarum*, `urn:cts:latinLit:phi1348.phi001:`
-1. Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
 1. Seneca, *Apocolocyntosis*, `urn:cts:latinLit:phi1017.phi011:`
 1. Tacitus, *Histories* `urn:cts:omar:phi1351.phi004.omar:`
 1. Tacitus, *Dialogus de Oratoribus* `urn:cts:omar:phi1351.phi003.omar:`
 1. Tacitus, *de Origine et Situ Germanorum Liber* `urn:cts:omar:phi1351.phi002.omar:`
-1. Livy, *Ab urbe condita*, `urn:cts:omar:phi0914.phi001:`	
 
  
 
 ##Cataloged but not yet citable
-- Ammianus Marcellinus, *Rerum Gestatrum* `urn:cts:latinLit:stoa0023.stoa001:`
 - Apuleius, *Flordia*, `urn:cts:latinLit:phi1212.phi003:`
 - Apuleius, *Metamorphoses*, `urn:cts:latinLit:phi1212.phi002:`
 - Apuleius, *Apologia*, `urn:cts:latinLit:phi1212.phi001:`
@@ -120,7 +121,6 @@
 - Horace, *Satires*, `urn:cts:latinLit:phi0893.phi004:`
 - Juvenal, *Satires*, `urn:cts:latinLit:phi1276.phi001:`
 - Lucan, *Pharsalia*, `urn:cts:latinLit:phi0917.phi001:`
-- Nepos, *Viae*, `urn:cts:latinLit:phi0588.phi001:`
 - Ovid, *Amores*, `urn:cts:latinLit:phi0959.phi001:`
 - Ovid, *Ars Amatoria*, `urn:cts:latinLit:phi0959.phi004:`
 - Ovid, *Ex Ponto*, `urn:cts:latinLit:phi0959.phi009:`
