@@ -13,6 +13,8 @@
 1. Tacitus, *Histories* `urn:cts:omar:phi1351.phi004.omar:`
 1. Tacitus, *Dialogus de Oratoribus* `urn:cts:omar:phi1351.phi003.omar:`
 1. Tacitus, *de Origine et Situ Germanorum Liber* `urn:cts:omar:phi1351.phi002.omar:`
+1. Livy, *Ab urbe condita*, `urn:cts:omar:phi0914.phi001:`	
+
  
 
 ##Cataloged but not yet citable
@@ -117,7 +119,6 @@
 - Horace, *Odes*, `urn:cts:latinLit:phi0893.phi001:`
 - Horace, *Satires*, `urn:cts:latinLit:phi0893.phi004:`
 - Juvenal, *Satires*, `urn:cts:latinLit:phi1276.phi001:`
-- Livy, *Ab urbe condita*, `urn:cts:omar:phi0914.phi001:`	
 - Lucan, *Pharsalia*, `urn:cts:latinLit:phi0917.phi001:`
 - Nepos, *Viae*, `urn:cts:latinLit:phi0588.phi001:`
 - Ovid, *Amores*, `urn:cts:latinLit:phi0959.phi001:`
