@@ -5,7 +5,6 @@
 ## Works we have made citable
 
 1. Caesar, *De Bello Gallico* `urn:cts:omar:phi0448.phi001.omar:`
-1. Caesar Augustus, *Res Gestae Divi Augusti*, `urn:cts:latinLit:phi1221.phi007;`
 1. Sallust, *Catilina* `urn:cts:omar:phi0631.phi001.omar:`
 1. Sallust, *Iugurtha* `urn:cts:omar:phi0631.phi002.omar:`
 1. Suetonius, *De Vita Caesarum*, `urn:cts:latinLit:phi1348.phi001:`
@@ -193,6 +192,9 @@
 
 ##Possible Repeats in catalog_from_tesserae.csv
 - Cicero, *Pro C. Rabiro perduellionis reo*; two identical entries 
+
+##Works with non-unique identifiers   
+-1. Caesar Augustus, *Res Gestae Divi Augusti*, `urn:cts:latinLit:phi1221.phi007;`
 
 ##Editorial Decisions
 - Biographical lives (Nepos, *Vitae*; Scriptores Historiae Augustae, *Historia Augustua*; Suetonius,*De Vita Caesarum*;) will be treated as a single, collective work as opposed to citing individual lives separably.  
