@@ -9,13 +9,17 @@
 1. Livy, *Ab urbe condita*, `urn:cts:omar:phi0914.phi001:`
 1. Nepos, *Viae*, `urn:cts:latinLit:phi0588.phi001:`	
 1. Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
+1. Quintilian, *Institutio Oratoria*, `urn:cts:latinLit:phi1002.phi001:`
 1. Sallust, *Catilina* `urn:cts:omar:phi0631.phi001.omar:`
 1. Sallust, *Iugurtha* `urn:cts:omar:phi0631.phi002.omar:`
+1. Scriptores Historiae Augustae, *Historia Augustua*, `urn:cts:latinLit:phi2331.phi001:`
 1. Suetonius, *De Vita Caesarum*, `urn:cts:latinLit:phi1348.phi001:`
 1. Seneca, *Apocolocyntosis*, `urn:cts:latinLit:phi1017.phi011:`
 1. Tacitus, *Histories* `urn:cts:omar:phi1351.phi004.omar:`
 1. Tacitus, *Dialogus de Oratoribus* `urn:cts:omar:phi1351.phi003.omar:`
 1. Tacitus, *de Origine et Situ Germanorum Liber* `urn:cts:omar:phi1351.phi002.omar:`
+1. Valerius Maximus, *Facta et Dicta Memorabilia*, `urn:cts:latinLit:phi1038.phi001:`
+1. Vergil, *Aeneid*, `urn:cts:latinLit:phi0690.phi003:`
 
  
 
@@ -150,7 +154,6 @@
 - Plautus, *Trinummus*, `urn:cts:latinLit:phi0119.phi019:`
 - Plautus, *Truculentus*, `urn:cts:latinLit:phi0119.phi020:`
 - Propertius, *Elegies*, `urn:cts:latinLit:phi0620.phi001:`
-- Quintilian, *Institutio Oratoria*, `urn:cts:latinLit:phi1002.phi001:`
 - Seneca, *Ad Lucilium Epistulae Morales*, `urn:cts:latinLit:phi1017.phi015:`
 - Seneca, *Agamemnon*, `urn:cts:latinLit:phi1017.phi007:`
 - Seneca, *De Beneficiis*, `urn:cts:latinLit:phi1017.phi013:`
@@ -177,10 +180,7 @@
 - Seneca the Elder, *Excerpta Controversiae*, `urn:cts:latinLit:phi1014.phi002:`
 - Seneca the Elder, *Fragmenta*, `urn:cts:latinLit:phi1014.phi004:`
 - Seneca the Elder, *Suasoriae*, `urn:cts:latinLit:phi1014.phi003:`
-- Scriptores Historiae Augustae, *Historia Augustua*, `urn:cts:latinLit:phi2331.phi001:`
-- Valerius Maximus, *Facta et Dicta Memorabilia*, `urn:cts:latinLit:phi1038.phi001:`
 - Vitruvius Pollio, *De Architectura*, `urn:cts:latinLit:phi1056.phi001:`
-- Vergil, *Aeneid*, `urn:cts:latinLit:phi0690.phi003:`
 - Vergil, *Eclogues*, `urn:cts:latinLit:phi0690.phi001:`
 - Vergil, *Georgics*, `urn:cts:latinLit:phi0690.phi002:`
 
@@ -195,7 +195,7 @@
 - Cicero, *Pro C. Rabiro perduellionis reo*; two identical entries 
 
 ##Works with non-unique identifiers   
--1. Caesar Augustus, *Res Gestae Divi Augusti*, `urn:cts:latinLit:phi1221.phi007;`
+- Caesar Augustus, *Res Gestae Divi Augusti*, `urn:cts:latinLit:phi1221.phi007;`
 
 ##Editorial Decisions
 - Biographical lives (Nepos, *Vitae*; Scriptores Historiae Augustae, *Historia Augustua*; Suetonius,*De Vita Caesarum*;) will be treated as a single, collective work as opposed to citing individual lives separably.  
