@@ -6,6 +6,7 @@
 
 1. Ammianus Marcellinus, *Rerum Gestatrum* `urn:cts:latinLit:stoa0023.stoa001:`
 1. Caesar, *De Bello Gallico* `urn:cts:omar:phi0448.phi001.omar:`
+1. Cicero, *Philippicae*, `urn:cts:latinLit:phi0474.phi035:`
 1. Livy, *Ab urbe condita*, `urn:cts:omar:phi0914.phi001:`
 1. Nepos, *Viae*, `urn:cts:latinLit:phi0588.phi001:`	
 1. Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
@@ -88,7 +89,6 @@
 - Cicero, *Lucullus*, `urn:cts:latinLit:phi0474.phi046:`
 - Cicero, *Orator*, `urn:cts:latinLit:phi0474.phi040:`
 - Cicero, *Paradoxa stoicorum ad M. Brutum*, `urn:cts:latinLit:phi0474.phi047:`
-- Cicero, *Philippicae*, `urn:cts:latinLit:phi0474.phi035:`
 - Cicero, *Post reditum in senatu*, `urn:cts:latinLit:phi0474.phi019:`
 - Cicero, *Pro A. Caecina*, `urn:cts:latinLit:phi0474.phi008:`
 - Cicero, *Pro Archia*, `urn:cts:latinLit:phi0474.phi016:`
