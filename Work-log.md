@@ -60,7 +60,6 @@
 - Boethius, *Utrum Pater Et Filius Ac Spiritus Sanctus De Divinitate Substantiali ter Praedicentur Liber*, `urn:cts:latinLit:stoa0058.stoa028:`
 - Catullus, *Carmina*, `urn:cts:latinLit:phi0472.phi001:`
 - Celsus, *De Medicina*, `urn:cts:latinLit:phi0836.phi002`
-- Cicero, *Brutus*, `urn:cts:latinLit:phi0474.phi059:`
 - Cicero, *Cum populo gratias egit*, `urn:cts:latinLit:phi0474.phi018:`
 - Cicero, *De Amicitia*, `urn:cts:latinLit:phi0474.phi052:`
 - Cicero, *De Divinatione*, `urn:cts:latinLit:phi0474.phi053:`
@@ -200,6 +199,7 @@
 
 ###Works with odd spacing in citation
 - Cicero, *Academica*, `urn:cts:latinLit:phi0474.phi045:`
+- Cicero, *Brutus*, `urn:cts:latinLit:phi0474.phi059:`
 
 ##Editorial Decisions
 - Biographical lives (Nepos, *Vitae*; Scriptores Historiae Augustae, *Historia Augustua*; Suetonius,*De Vita Caesarum*;) will be treated as a single, collective work as opposed to citing individual lives separably.  
