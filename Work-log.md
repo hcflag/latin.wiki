@@ -197,6 +197,7 @@
 ##Works with issues in their identifiers   
 ###Works with non unique identifiers 
 - Caesar Augustus, *Res Gestae Divi Augusti*, `urn:cts:latinLit:phi1221.phi007;`
+
 ###Works with odd spacing in citation
 - Cicero, *Academica*, `urn:cts:latinLit:phi0474.phi045:`
 
