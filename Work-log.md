@@ -20,6 +20,9 @@
 1. Tacitus, *de Origine et Situ Germanorum Liber* `urn:cts:omar:phi1351.phi002.omar:`
 1. Valerius Maximus, *Facta et Dicta Memorabilia*, `urn:cts:latinLit:phi1038.phi001:`
 1. Vergil, *Aeneid*, `urn:cts:latinLit:phi0690.phi003:`
+1. Vergil, *Eclogues*, `urn:cts:latinLit:phi0690.phi001:`
+1. Vergil, *Georgics*, `urn:cts:latinLit:phi0690.phi002:`
+
 
  
 
@@ -181,8 +184,6 @@
 - Seneca the Elder, *Fragmenta*, `urn:cts:latinLit:phi1014.phi004:`
 - Seneca the Elder, *Suasoriae*, `urn:cts:latinLit:phi1014.phi003:`
 - Vitruvius Pollio, *De Architectura*, `urn:cts:latinLit:phi1056.phi001:`
-- Vergil, *Eclogues*, `urn:cts:latinLit:phi0690.phi001:`
-- Vergil, *Georgics*, `urn:cts:latinLit:phi0690.phi002:`
 
 
 ##Works Not in Perseus Catalog but in Tesserae
