@@ -6,6 +6,13 @@
 
 1. Ammianus Marcellinus, *Rerum Gestatrum* `urn:cts:latinLit:stoa0023.stoa001:`
 1. Caesar, *De Bello Gallico* `urn:cts:omar:phi0448.phi001.omar:`
+1. Cicero, *De Amicitia*, `urn:cts:latinLit:phi0474.phi052:`
+1. Cicero, *De Divinatione*, `urn:cts:latinLit:phi0474.phi053:`
+1. Cicero, *De Officiis*, `urn:cts:latinLit:phi0474.phi055:`
+1. Cicero, *De Oratore*, `urn:cts:latinLit:phi0474.phi037:`
+1. Cicero, *In Catilinam*, `urn:cts:latinLit:phi0474.phi013:`
+1. Cicero, *In Vatinium*, `urn:cts:latinLit:phi0474.phi023:`
+1. Cicero, *Letters to Atticus*, `urn:cts:latinLit:phi0474.phi052:`
 1. Cicero, *Philippicae*, `urn:cts:latinLit:phi0474.phi035:`
 1. Livy, *Ab urbe condita*, `urn:cts:omar:phi0914.phi001:`
 1. Nepos, *Viae*, `urn:cts:latinLit:phi0588.phi001:`	
@@ -62,14 +69,10 @@
 - Catullus, *Carmina*, `urn:cts:latinLit:phi0472.phi001:`
 - Celsus, *De Medicina*, `urn:cts:latinLit:phi0836.phi002`
 - Cicero, *Cum populo gratias egit*, `urn:cts:latinLit:phi0474.phi018:`
-- Cicero, *De Amicitia*, `urn:cts:latinLit:phi0474.phi052:`
-- Cicero, *De Divinatione*, `urn:cts:latinLit:phi0474.phi053:`
 - Cicero, *De Fato*, `urn:cts:latinLit:phi0474.phi054:`
 - Cicero, *De Finibus Bonorum et Malorum*, `urn:cts:latinLit:phi0474.phi048:`
 - Cicero, *De Inventione*, `urn:cts:latinLit:phi0474.phi036:`
-- Cicero, *De Officiis*, `urn:cts:latinLit:phi0474.phi055:`
 - Cicero, *De Optimo Genere Oratorum*, `urn:cts:latinLit:phi0474.phi041:`
-- Cicero, *De Oratore*, `urn:cts:latinLit:phi0474.phi037:`
 - Cicero, *De Partitione Oratore*, `urn:cts:latinLit:phi0474.phi038:`
 - Cicero, *De Republica*, `urn:cts:latinLit:phi0474.phi043:`
 - Cicero, *De Senectute*, `urn:cts:latinLit:phi0474.phi051:`
@@ -80,10 +83,7 @@
 - Cicero, *Divinatio in Q. Caecilius*, `urn:cts:latinLit:phi0474.phi004:`
 - Cicero, *Against Verres*, `urn:cts:latinLit:phi0474.phi005:`
 - Cicero, *Epistulae ad Familiares*, `urn:cts:latinLit:phi0474.phi056:`
-- Cicero, *In Catilinam*, `urn:cts:latinLit:phi0474.phi013:`
 - Cicero, *In L. Pisonem*, `urn:cts:latinLit:phi0474.phi027:`
-- Cicero, *In Vatinium*, `urn:cts:latinLit:phi0474.phi023:`
-- Cicero, *Letters to Atticus*, `urn:cts:latinLit:phi0474.phi052:`
 - Cicero, *Letters to and from Brutus*, `urn:cts:latinLit:phi0474.phi058:`
 - Cicero, *Letters to and from Quintus*, `urn:cts:latinLit:phi0474.phi059:`
 - Cicero, *Lucullus*, `urn:cts:latinLit:phi0474.phi046:`
