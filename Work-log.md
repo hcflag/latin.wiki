@@ -8,6 +8,10 @@
 1. Caesar Augustus, *Res Gestae Divi Augusti*, `urn:cts:latinLit:phi1221.phi007;`
 1. Caesar, *De Bello Gallico* `urn:cts:omar:phi0448.phi001.omar:`
 1. Cicero, *De Amicitia*, `urn:cts:latinLit:phi0474.phi052:`
+1. Cicero, *Cum populo gratias egit*, `urn:cts:latinLit:phi0474.phi018:`
+1. Cicero, *De Fato*, `urn:cts:latinLit:phi0474.phi054:`
+1. Cicero, *De Finibus Bonorum et Malorum*, `urn:cts:latinLit:phi0474.phi048:`
+1. Cicero, *De Inventione*, `urn:cts:latinLit:phi0474.phi036:`
 1. Cicero, *De Divinatione*, `urn:cts:latinLit:phi0474.phi053:`
 1. Cicero, *De Officiis*, `urn:cts:latinLit:phi0474.phi055:`
 1. Cicero, *De Oratore*, `urn:cts:latinLit:phi0474.phi037:`
@@ -32,8 +36,6 @@
 1. Vergil, *Eclogues*, `urn:cts:latinLit:phi0690.phi001:`
 1. Vergil, *Georgics*, `urn:cts:latinLit:phi0690.phi002:`
 
-
- 
 
 ##Cataloged but not yet citable
 - Apuleius, *Flordia*, `urn:cts:latinLit:phi1212.phi003:`
@@ -69,10 +71,6 @@
 - Boethius, *Utrum Pater Et Filius Ac Spiritus Sanctus De Divinitate Substantiali ter Praedicentur Liber*, `urn:cts:latinLit:stoa0058.stoa028:`
 - Catullus, *Carmina*, `urn:cts:latinLit:phi0472.phi001:`
 - Celsus, *De Medicina*, `urn:cts:latinLit:phi0836.phi002`
-- Cicero, *Cum populo gratias egit*, `urn:cts:latinLit:phi0474.phi018:`
-- Cicero, *De Fato*, `urn:cts:latinLit:phi0474.phi054:`
-- Cicero, *De Finibus Bonorum et Malorum*, `urn:cts:latinLit:phi0474.phi048:`
-- Cicero, *De Inventione*, `urn:cts:latinLit:phi0474.phi036:`
 - Cicero, *De Optimo Genere Oratorum*, `urn:cts:latinLit:phi0474.phi041:`
 - Cicero, *De Partitione Oratore*, `urn:cts:latinLit:phi0474.phi038:`
 - Cicero, *De Republica*, `urn:cts:latinLit:phi0474.phi043:`
