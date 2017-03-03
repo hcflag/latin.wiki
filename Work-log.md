@@ -5,6 +5,7 @@
 ## Works we have made citable
 
 1. Ammianus Marcellinus, *Rerum Gestatrum* `urn:cts:latinLit:stoa0023.stoa001:`
+1. Caesar Augustus, *Res Gestae Divi Augusti*, `urn:cts:latinLit:phi1221.phi007;`
 1. Caesar, *De Bello Gallico* `urn:cts:omar:phi0448.phi001.omar:`
 1. Cicero, *De Amicitia*, `urn:cts:latinLit:phi0474.phi052:`
 1. Cicero, *De Divinatione*, `urn:cts:latinLit:phi0474.phi053:`
@@ -195,8 +196,6 @@
 
 ##Works with issues in their identifiers   
 ###Works with non unique identifiers 
-- Caesar Augustus, *Res Gestae Divi Augusti*, `urn:cts:latinLit:phi1221.phi007;`
-
 ###Works with odd spacing in citation
 - Cicero, *Academica*, `urn:cts:latinLit:phi0474.phi045:`
 - Cicero, *Brutus*, `urn:cts:latinLit:phi0474.phi059:`
