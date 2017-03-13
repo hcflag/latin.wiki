@@ -19,6 +19,9 @@
 1. Cicero, *In Vatinium*, `urn:cts:latinLit:phi0474.phi023:`
 1. Cicero, *Letters to Atticus*, `urn:cts:latinLit:phi0474.phi052:`
 1. Cicero, *Philippicae*, `urn:cts:latinLit:phi0474.phi035:`
+1. Cicero, *De Optimo Genere Oratorum*, `urn:cts:latinLit:phi0474.phi041:`
+1. Cicero, *De Partitione Oratore*, `urn:cts:latinLit:phi0474.phi038:`
+1. Cicero, *De Senectute*, `urn:cts:latinLit:phi0474.phi051:`
 1. Livy, *Ab urbe condita*, `urn:cts:omar:phi0914.phi001:`
 1. Nepos, *Viae*, `urn:cts:latinLit:phi0588.phi001:`	
 1. Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
@@ -71,14 +74,10 @@
 - Boethius, *Utrum Pater Et Filius Ac Spiritus Sanctus De Divinitate Substantiali ter Praedicentur Liber*, `urn:cts:latinLit:stoa0058.stoa028:`
 - Catullus, *Carmina*, `urn:cts:latinLit:phi0472.phi001:`
 - Celsus, *De Medicina*, `urn:cts:latinLit:phi0836.phi002`
-- Cicero, *De Optimo Genere Oratorum*, `urn:cts:latinLit:phi0474.phi041:`
-- Cicero, *De Partitione Oratore*, `urn:cts:latinLit:phi0474.phi038:`
 - Cicero, *De Republica*, `urn:cts:latinLit:phi0474.phi043:`
-- Cicero, *De Senectute*, `urn:cts:latinLit:phi0474.phi051:`
 - Cicero, *De domo sua*, `urn:cts:latinLit:phi0474.phi020:`
 - Cicero, *De haruspicum responso*, `urn:cts:latinLit:phi0474.phi021:`
 - Cicero, *De imperio Cn. Pompei*, `urn:cts:latinLit:phi0474.phi009:`
-- Cicero, *De provinciis consularibus*, `urn:cts:latinLit:phi0474.phi025:`
 - Cicero, *Divinatio in Q. Caecilius*, `urn:cts:latinLit:phi0474.phi004:`
 - Cicero, *Against Verres*, `urn:cts:latinLit:phi0474.phi005:`
 - Cicero, *Epistulae ad Familiares*, `urn:cts:latinLit:phi0474.phi056:`
@@ -191,6 +190,9 @@
 
 ##Possible Repeats in catalog_from_tesserae.csv
 - Cicero, *Pro C. Rabiro perduellionis reo*; two identical entries 
+
+##Works with incorrect citation in FLAG edition
+- Cicero, *De provinciis consularibus*, `urn:cts:latinLit:phi0474.phi025:`
 
 ##Works with issues in their identifiers   
 ###Works with non unique identifiers 
