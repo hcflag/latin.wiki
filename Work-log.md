@@ -15,6 +15,11 @@
 1. Cicero, *De Divinatione*, `urn:cts:latinLit:phi0474.phi053:`
 1. Cicero, *De Officiis*, `urn:cts:latinLit:phi0474.phi055:`
 1. Cicero, *De Oratore*, `urn:cts:latinLit:phi0474.phi037:`
+1. Cicero, *De domo sua*, `urn:cts:latinLit:phi0474.phi020:`
+1. Cicero, *De haruspicum responso*, `urn:cts:latinLit:phi0474.phi021:`
+1. Cicero, *Divinatio in Q. Caecilius*, `urn:cts:latinLit:phi0474.phi004:`
+1. Cicero, *Against Verres*, `urn:cts:latinLit:phi0474.phi005:`
+1. Cicero, *Epistulae ad Familiares*, `urn:cts:latinLit:phi0474.phi056:`
 1. Cicero, *In Catilinam*, `urn:cts:latinLit:phi0474.phi013:`
 1. Cicero, *In Vatinium*, `urn:cts:latinLit:phi0474.phi023:`
 1. Cicero, *Letters to Atticus*, `urn:cts:latinLit:phi0474.phi052:`
@@ -75,12 +80,7 @@
 - Catullus, *Carmina*, `urn:cts:latinLit:phi0472.phi001:`
 - Celsus, *De Medicina*, `urn:cts:latinLit:phi0836.phi002`
 - Cicero, *De Republica*, `urn:cts:latinLit:phi0474.phi043:`
-- Cicero, *De domo sua*, `urn:cts:latinLit:phi0474.phi020:`
-- Cicero, *De haruspicum responso*, `urn:cts:latinLit:phi0474.phi021:`
 - Cicero, *De imperio Cn. Pompei*, `urn:cts:latinLit:phi0474.phi009:`
-- Cicero, *Divinatio in Q. Caecilius*, `urn:cts:latinLit:phi0474.phi004:`
-- Cicero, *Against Verres*, `urn:cts:latinLit:phi0474.phi005:`
-- Cicero, *Epistulae ad Familiares*, `urn:cts:latinLit:phi0474.phi056:`
 - Cicero, *In L. Pisonem*, `urn:cts:latinLit:phi0474.phi027:`
 - Cicero, *Letters to and from Brutus*, `urn:cts:latinLit:phi0474.phi058:`
 - Cicero, *Letters to and from Quintus*, `urn:cts:latinLit:phi0474.phi059:`
