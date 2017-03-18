@@ -31,6 +31,9 @@
 1. Cicero, *De Partitione Oratore*, `urn:cts:latinLit:phi0474.phi038:`
 1. Cicero, *De Senectute*, `urn:cts:latinLit:phi0474.phi051:`
 1. Cicero, *De provinciis consularibus*, `urn:cts:latinLit:phi0474.phi025:`
+1. Cicero, *Letters to and from Quintus*, `urn:cts:latinLit:phi0474.phi059:`
+1. Cicero, *Orator*, `urn:cts:latinLit:phi0474.phi040:`
+
 1. Livy, *Ab urbe condita*, `urn:cts:omar:phi0914.phi001:`
 1. Nepos, *Viae*, `urn:cts:latinLit:phi0588.phi001:`	
 1. Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
@@ -83,10 +86,6 @@
 - Boethius, *Utrum Pater Et Filius Ac Spiritus Sanctus De Divinitate Substantiali ter Praedicentur Liber*, `urn:cts:latinLit:stoa0058.stoa028:`
 - Catullus, *Carmina*, `urn:cts:latinLit:phi0472.phi001:`
 - Celsus, *De Medicina*, `urn:cts:latinLit:phi0836.phi002`
-- Cicero, *Letters to and from Quintus*, `urn:cts:latinLit:phi0474.phi059:`
-- Cicero, *Lucullus*, `urn:cts:latinLit:phi0474.phi046:`
-- Cicero, *Orator*, `urn:cts:latinLit:phi0474.phi040:`
-- Cicero, *Paradoxa stoicorum ad M. Brutum*, `urn:cts:latinLit:phi0474.phi047:`
 - Cicero, *Post reditum in senatu*, `urn:cts:latinLit:phi0474.phi019:`
 - Cicero, *Pro A. Caecina*, `urn:cts:latinLit:phi0474.phi008:`
 - Cicero, *Pro Archia*, `urn:cts:latinLit:phi0474.phi016:`
@@ -198,6 +197,11 @@
 - Cicero, *Academica*, `urn:cts:latinLit:phi0474.phi045:`
 - Cicero, *Brutus*, `urn:cts:latinLit:phi0474.phi059:`
 - Cicero, *Letters to and from Brutus*, `urn:cts:latinLit:phi0474.phi058:`
+- Cicero, *Lucullus*, `urn:cts:latinLit:phi0474.phi046:`
+
+## Works with mistakes in character sets
+- Cicero, *Paradoxa stoicorum ad M. Brutum*, `urn:cts:latinLit:phi0474.phi047:`
+
 
 
 ## Editorial Decisions
