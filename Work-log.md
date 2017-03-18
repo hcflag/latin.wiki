@@ -17,6 +17,9 @@
 1. Cicero, *De Oratore*, `urn:cts:latinLit:phi0474.phi037:`
 1. Cicero, *De domo sua*, `urn:cts:latinLit:phi0474.phi020:`
 1. Cicero, *De haruspicum responso*, `urn:cts:latinLit:phi0474.phi021:`
+1. Cicero, *De Republica*, `urn:cts:latinLit:phi0474.phi043:`
+1. Cicero, *De imperio Cn. Pompei*, `urn:cts:latinLit:phi0474.phi009:`
+1. Cicero, *In L. Pisonem*, `urn:cts:latinLit:phi0474.phi027:`
 1. Cicero, *Divinatio in Q. Caecilius*, `urn:cts:latinLit:phi0474.phi004:`
 1. Cicero, *Against Verres*, `urn:cts:latinLit:phi0474.phi005:`
 1. Cicero, *Epistulae ad Familiares*, `urn:cts:latinLit:phi0474.phi056:`
@@ -27,6 +30,7 @@
 1. Cicero, *De Optimo Genere Oratorum*, `urn:cts:latinLit:phi0474.phi041:`
 1. Cicero, *De Partitione Oratore*, `urn:cts:latinLit:phi0474.phi038:`
 1. Cicero, *De Senectute*, `urn:cts:latinLit:phi0474.phi051:`
+1. Cicero, *De provinciis consularibus*, `urn:cts:latinLit:phi0474.phi025:`
 1. Livy, *Ab urbe condita*, `urn:cts:omar:phi0914.phi001:`
 1. Nepos, *Viae*, `urn:cts:latinLit:phi0588.phi001:`	
 1. Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
@@ -79,10 +83,6 @@
 - Boethius, *Utrum Pater Et Filius Ac Spiritus Sanctus De Divinitate Substantiali ter Praedicentur Liber*, `urn:cts:latinLit:stoa0058.stoa028:`
 - Catullus, *Carmina*, `urn:cts:latinLit:phi0472.phi001:`
 - Celsus, *De Medicina*, `urn:cts:latinLit:phi0836.phi002`
-- Cicero, *De Republica*, `urn:cts:latinLit:phi0474.phi043:`
-- Cicero, *De imperio Cn. Pompei*, `urn:cts:latinLit:phi0474.phi009:`
-- Cicero, *In L. Pisonem*, `urn:cts:latinLit:phi0474.phi027:`
-- Cicero, *Letters to and from Brutus*, `urn:cts:latinLit:phi0474.phi058:`
 - Cicero, *Letters to and from Quintus*, `urn:cts:latinLit:phi0474.phi059:`
 - Cicero, *Lucullus*, `urn:cts:latinLit:phi0474.phi046:`
 - Cicero, *Orator*, `urn:cts:latinLit:phi0474.phi040:`
@@ -190,8 +190,6 @@
 
 ## Possible Repeats in catalog_from_tesserae.csv
 - Cicero, *Pro C. Rabiro perduellionis reo*; two identical entries 
-## Works with incorrect citation in FLAG edition
-- Cicero, *De provinciis consularibus*, `urn:cts:latinLit:phi0474.phi025:`
 
 ## Works with issues in their identifiers   
 
@@ -199,6 +197,8 @@
 
 - Cicero, *Academica*, `urn:cts:latinLit:phi0474.phi045:`
 - Cicero, *Brutus*, `urn:cts:latinLit:phi0474.phi059:`
+- Cicero, *Letters to and from Brutus*, `urn:cts:latinLit:phi0474.phi058:`
+
 
 ## Editorial Decisions
 - Biographical lives (Nepos, *Vitae*; Scriptores Historiae Augustae, *Historia Augustua*; Suetonius,*De Vita Caesarum*;) will be treated as a single, collective work as opposed to citing individual lives separably.  
