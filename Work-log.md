@@ -45,8 +45,7 @@
 1. Vergil, *Georgics*, `urn:cts:latinLit:phi0690.phi002:`
 
 
-##Cataloged but not yet citable
-
+## Cataloged but not yet citable
 - Apuleius, *Flordia*, `urn:cts:latinLit:phi1212.phi003:`
 - Apuleius, *Metamorphoses*, `urn:cts:latinLit:phi1212.phi002:`
 - Apuleius, *Apologia*, `urn:cts:latinLit:phi1212.phi001:`
@@ -183,27 +182,23 @@
 - Vitruvius Pollio, *De Architectura*, `urn:cts:latinLit:phi1056.phi001:`
 
 
-##Works Not in Perseus Catalog but in Tesserae
-
+## Works Not in Perseus Catalog but in Tesserae
 - Bede, *Historiam ecclesiasticam gentis Anglorum*
 - Ovid, *Heroides*
 - Pseudo-Quintilian, *Major Declamations*
 - Q. Cicero, *Essay on Running for Consul*
 
-##Possible Repeats in catalog_from_tesserae.csv
+## Possible Repeats in catalog_from_tesserae.csv
 - Cicero, *Pro C. Rabiro perduellionis reo*; two identical entries 
-
-##Works with incorrect citation in FLAG edition
-
+## Works with incorrect citation in FLAG edition
 - Cicero, *De provinciis consularibus*, `urn:cts:latinLit:phi0474.phi025:`
 
-##Works with issues in their identifiers   
+## Works with issues in their identifiers   
 
-###Works with odd spacing in citation
+### Works with odd spacing in citation
 
 - Cicero, *Academica*, `urn:cts:latinLit:phi0474.phi045:`
 - Cicero, *Brutus*, `urn:cts:latinLit:phi0474.phi059:`
 
-##Editorial Decisions
-
+## Editorial Decisions
 - Biographical lives (Nepos, *Vitae*; Scriptores Historiae Augustae, *Historia Augustua*; Suetonius,*De Vita Caesarum*;) will be treated as a single, collective work as opposed to citing individual lives separably.  
