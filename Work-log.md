@@ -46,6 +46,7 @@
 
 
 ##Cataloged but not yet citable
+
 - Apuleius, *Flordia*, `urn:cts:latinLit:phi1212.phi003:`
 - Apuleius, *Metamorphoses*, `urn:cts:latinLit:phi1212.phi002:`
 - Apuleius, *Apologia*, `urn:cts:latinLit:phi1212.phi001:`
@@ -183,6 +184,7 @@
 
 
 ##Works Not in Perseus Catalog but in Tesserae
+
 - Bede, *Historiam ecclesiasticam gentis Anglorum*
 - Ovid, *Heroides*
 - Pseudo-Quintilian, *Major Declamations*
@@ -192,13 +194,16 @@
 - Cicero, *Pro C. Rabiro perduellionis reo*; two identical entries 
 
 ##Works with incorrect citation in FLAG edition
+
 - Cicero, *De provinciis consularibus*, `urn:cts:latinLit:phi0474.phi025:`
 
 ##Works with issues in their identifiers   
-###Works with non unique identifiers 
+
 ###Works with odd spacing in citation
+
 - Cicero, *Academica*, `urn:cts:latinLit:phi0474.phi045:`
 - Cicero, *Brutus*, `urn:cts:latinLit:phi0474.phi059:`
 
 ##Editorial Decisions
+
 - Biographical lives (Nepos, *Vitae*; Scriptores Historiae Augustae, *Historia Augustua*; Suetonius,*De Vita Caesarum*;) will be treated as a single, collective work as opposed to citing individual lives separably.  
