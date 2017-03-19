@@ -33,7 +33,10 @@
 1. Cicero, *De provinciis consularibus*, `urn:cts:latinLit:phi0474.phi025:`
 1. Cicero, *Letters to and from Quintus*, `urn:cts:latinLit:phi0474.phi059:`
 1. Cicero, *Orator*, `urn:cts:latinLit:phi0474.phi040:`
-
+1. Cicero, *Post reditum in senatu*, `urn:cts:latinLit:phi0474.phi019:`
+1. Cicero, *Pro A. Caecina*, `urn:cts:latinLit:phi0474.phi008:`
+1. Cicero, *Pro Archia*, `urn:cts:latinLit:phi0474.phi016:`
+1. Cicero, *Pro Balbo*, `urn:cts:latinLit:phi0474.phi026:`
 1. Livy, *Ab urbe condita*, `urn:cts:omar:phi0914.phi001:`
 1. Nepos, *Viae*, `urn:cts:latinLit:phi0588.phi001:`	
 1. Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
@@ -86,10 +89,6 @@
 - Boethius, *Utrum Pater Et Filius Ac Spiritus Sanctus De Divinitate Substantiali ter Praedicentur Liber*, `urn:cts:latinLit:stoa0058.stoa028:`
 - Catullus, *Carmina*, `urn:cts:latinLit:phi0472.phi001:`
 - Celsus, *De Medicina*, `urn:cts:latinLit:phi0836.phi002`
-- Cicero, *Post reditum in senatu*, `urn:cts:latinLit:phi0474.phi019:`
-- Cicero, *Pro A. Caecina*, `urn:cts:latinLit:phi0474.phi008:`
-- Cicero, *Pro Archia*, `urn:cts:latinLit:phi0474.phi016:`
-- Cicero, *Pro Balbo*, `urn:cts:latinLit:phi0474.phi026:`
 - Cicero, *Pro C. Rabiro postumo*, `urn:cts:latinLit:phi0474.phi030:`
 - Cicero, *Pro Cluentio*, `urn:cts:latinLit:phi0474.phi010:`
 - Cicero, *Pro Fronteio*, `urn:cts:latinLit:phi0474.phi007:`
