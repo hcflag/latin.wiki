@@ -37,6 +37,9 @@
 1. Cicero, *Pro A. Caecina*, `urn:cts:latinLit:phi0474.phi008:`
 1. Cicero, *Pro Archia*, `urn:cts:latinLit:phi0474.phi016:`
 1. Cicero, *Pro Balbo*, `urn:cts:latinLit:phi0474.phi026:`
+1. Cicero, *Pro C. Rabiro postumo*, `urn:cts:latinLit:phi0474.phi030:`
+1. Cicero, *Pro Cluentio*, `urn:cts:latinLit:phi0474.phi010:`
+1. Cicero, *Pro Fronteio*, `urn:cts:latinLit:phi0474.phi007:`
 1. Livy, *Ab urbe condita*, `urn:cts:omar:phi0914.phi001:`
 1. Nepos, *Viae*, `urn:cts:latinLit:phi0588.phi001:`	
 1. Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
@@ -46,6 +49,8 @@
 1. Scriptores Historiae Augustae, *Historia Augustua*, `urn:cts:latinLit:phi2331.phi001:`
 1. Suetonius, *De Vita Caesarum*, `urn:cts:latinLit:phi1348.phi001:`
 1. Seneca, *Apocolocyntosis*, `urn:cts:latinLit:phi1017.phi011:`
+1. Tacitus, *Annales* `urn:cts:latinLit:phi1351.phi005`
+1. Tacitus, *Agricola* `urn:cts:latinLit:phi1351.phi001`
 1. Tacitus, *Histories* `urn:cts:omar:phi1351.phi004.omar:`
 1. Tacitus, *Dialogus de Oratoribus* `urn:cts:omar:phi1351.phi003.omar:`
 1. Tacitus, *de Origine et Situ Germanorum Liber* `urn:cts:omar:phi1351.phi002.omar:`
@@ -89,9 +94,6 @@
 - Boethius, *Utrum Pater Et Filius Ac Spiritus Sanctus De Divinitate Substantiali ter Praedicentur Liber*, `urn:cts:latinLit:stoa0058.stoa028:`
 - Catullus, *Carmina*, `urn:cts:latinLit:phi0472.phi001:`
 - Celsus, *De Medicina*, `urn:cts:latinLit:phi0836.phi002`
-- Cicero, *Pro C. Rabiro postumo*, `urn:cts:latinLit:phi0474.phi030:`
-- Cicero, *Pro Cluentio*, `urn:cts:latinLit:phi0474.phi010:`
-- Cicero, *Pro Fronteio*, `urn:cts:latinLit:phi0474.phi007:`
 - Cicero, *Pro L. Flacco*, `urn:cts:latinLit:phi0474.phi017:`
 - Cicero, *Pro M. Caelio*, `urn:cts:latinLit:phi0474.phi024:`
 - Cicero, *Pro Marcello*, `urn:cts:latinLit:phi0474.phi032:`
