@@ -40,7 +40,16 @@
 1. Cicero, *Pro C. Rabiro postumo*, `urn:cts:latinLit:phi0474.phi030:`
 1. Cicero, *Pro Cluentio*, `urn:cts:latinLit:phi0474.phi010:`
 1. Cicero, *Pro Fronteio*, `urn:cts:latinLit:phi0474.phi007:`
-1. Livy, *Ab urbe condita*, `urn:cts:omar:phi0914.phi001:`
+1. Cicero, *Pro L. Flacco*, `urn:cts:latinLit:phi0474.phi017:`
+1. Cicero, *Pro M. Caelio*, `urn:cts:latinLit:phi0474.phi024:`
+1. Cicero, *Pro Marcello*, `urn:cts:latinLit:phi0474.phi032:`
+1. Cicero, *Pro Milone*, `urn:cts:latinLit:phi0474.phi031:`
+1. Cicero, *Pro Muerna*, `urn:cts:latinLit:phi0474.phi014:`
+1. Cicero, *Pro Plancio*, `urn:cts:latinLit:phi0474.phi028:`
+1. Cicero, *Pro Publius Quincto*, `urn:cts:latinLit:phi0474.phi001:`
+1. Cicero, *Pro Q. Roscio comoedo*, `urn:cts:latinLit:phi0474.phi003:`
+1. Cicero, *Pro S. Roscio*, `urn:cts:latinLit:phi0474.phi002:`
+1. Cicero, *Pro Sestio*, `urn:cts:latinLit:phi0474.phi022:`
 1. Nepos, *Viae*, `urn:cts:latinLit:phi0588.phi001:`	
 1. Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
 1. Quintilian, *Institutio Oratoria*, `urn:cts:latinLit:phi1002.phi001:`
@@ -94,17 +103,7 @@
 - Boethius, *Utrum Pater Et Filius Ac Spiritus Sanctus De Divinitate Substantiali ter Praedicentur Liber*, `urn:cts:latinLit:stoa0058.stoa028:`
 - Catullus, *Carmina*, `urn:cts:latinLit:phi0472.phi001:`
 - Celsus, *De Medicina*, `urn:cts:latinLit:phi0836.phi002`
-- Cicero, *Pro L. Flacco*, `urn:cts:latinLit:phi0474.phi017:`
-- Cicero, *Pro M. Caelio*, `urn:cts:latinLit:phi0474.phi024:`
-- Cicero, *Pro Marcello*, `urn:cts:latinLit:phi0474.phi032:`
-- Cicero, *Pro Milone*, `urn:cts:latinLit:phi0474.phi031:`
-- Cicero, *Pro Muerna*, `urn:cts:latinLit:phi0474.phi014:`
-- Cicero, *Pro Plancio*, `urn:cts:latinLit:phi0474.phi028:`
-- Cicero, *Pro Publius Quincto*, `urn:cts:latinLit:phi0474.phi001:`
-- Cicero, *Pro Q. Roscio comoedo*, `urn:cts:latinLit:phi0474.phi003:`
-- Cicero, *Pro S. Roscio*, `urn:cts:latinLit:phi0474.phi002:`
 - Cicero, *Pro Scauro*, `urn:cts:latinLit:phi0474.phi029:`
-- Cicero, *Pro Sestio*, `urn:cts:latinLit:phi0474.phi022:`
 - Cicero, *Pro Sulla*, `urn:cts:latinLit:phi0474.phi015:`
 - Cicero, *Timaeus*, `urn:cts:latinLit:phi0474.phi072:`
 - Cicero, *Topica*, `urn:cts:latinLit:phi0474.phi042:`
