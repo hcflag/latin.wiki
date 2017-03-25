@@ -50,6 +50,10 @@
 1. Cicero, *Pro Q. Roscio comoedo*, `urn:cts:latinLit:phi0474.phi003:`
 1. Cicero, *Pro S. Roscio*, `urn:cts:latinLit:phi0474.phi002:`
 1. Cicero, *Pro Sestio*, `urn:cts:latinLit:phi0474.phi022:`
+1. Cicero, *Pro Sulla*, `urn:cts:latinLit:phi0474.phi015:`
+1. Cicero, *Timaeus*, `urn:cts:latinLit:phi0474.phi072:`
+1. Cicero, *Topica*, `urn:cts:latinLit:phi0474.phi042:`
+1. Cicero, *Tusculanae Disputationes*, `urn:cts:latinLit:phi0474.phi049:`
 1. Nepos, *Viae*, `urn:cts:latinLit:phi0588.phi001:`	
 1. Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
 1. Quintilian, *Institutio Oratoria*, `urn:cts:latinLit:phi1002.phi001:`
@@ -104,10 +108,6 @@
 - Catullus, *Carmina*, `urn:cts:latinLit:phi0472.phi001:`
 - Celsus, *De Medicina*, `urn:cts:latinLit:phi0836.phi002`
 - Cicero, *Pro Scauro*, `urn:cts:latinLit:phi0474.phi029:`
-- Cicero, *Pro Sulla*, `urn:cts:latinLit:phi0474.phi015:`
-- Cicero, *Timaeus*, `urn:cts:latinLit:phi0474.phi072:`
-- Cicero, *Topica*, `urn:cts:latinLit:phi0474.phi042:`
-- Cicero, *Tusculanae Disputationes*, `urn:cts:latinLit:phi0474.phi049:`
 - Claudianus, *De consulatu Stilichonis* `urn:cts:latinLit:stoa0089.stoa004:`
 - Claudianus, *Epithalamium de nuptiis Honorii Augusti* `urn:cts:latinLit:stoa0089.stoa006:`
 - Claudianus, *de Bello Gothico* `urn:cts:latinLit:stoa0089.stoa003:`
