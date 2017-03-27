@@ -54,6 +54,12 @@
 1. Cicero, *Timaeus*, `urn:cts:latinLit:phi0474.phi072:`
 1. Cicero, *Topica*, `urn:cts:latinLit:phi0474.phi042:`
 1. Cicero, *Tusculanae Disputationes*, `urn:cts:latinLit:phi0474.phi049:`
+1. Horace, *Arts Poetica*, `urn:cts:latinLit:phi0893.phi006:`
+1. Horace, *Carmen Saeculare*, `urn:cts:latinLit:phi0893.phi002:`
+1. Horace, *Epistles*, `urn:cts:latinLit:phi0893.phi005:`
+1. Horace, *Epodes*, `urn:cts:latinLit:phi0893.phi003:`
+1. Horace, *Odes*, `urn:cts:latinLit:phi0893.phi001:`
+1. Horace, *Satires*, `urn:cts:latinLit:phi0893.phi004:`
 1. Nepos, *Viae*, `urn:cts:latinLit:phi0588.phi001:`	
 1. Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
 1. Quintilian, *Institutio Oratoria*, `urn:cts:latinLit:phi1002.phi001:`
@@ -115,12 +121,7 @@
 - Curtius Rufus, *Historiae Alexandri Magni*, `urn:cts:latinLit:phi0860.phi001:`
 - Florus, *Epitome Rerum Romanorum*, `urn:cts:latinLit:phi1242.phi001:`
 - Gellius, *Attic Nights*, `urn:cts:latinLit:phi1254.phi001:`
-- Horace, *Arts Poetica*, `urn:cts:latinLit:phi0893.phi006:`
-- Horace, *Carmen Saeculare*, `urn:cts:latinLit:phi0893.phi002:`
-- Horace, *Epistles*, `urn:cts:latinLit:phi0893.phi005:`
-- Horace, *Epodes*, `urn:cts:latinLit:phi0893.phi003:`
-- Horace, *Odes*, `urn:cts:latinLit:phi0893.phi001:`
-- Horace, *Satires*, `urn:cts:latinLit:phi0893.phi004:`
+
 - Juvenal, *Satires*, `urn:cts:latinLit:phi1276.phi001:`
 - Lucan, *Pharsalia*, `urn:cts:latinLit:phi0917.phi001:`
 - Ovid, *Amores*, `urn:cts:latinLit:phi0959.phi001:`
