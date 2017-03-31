@@ -60,6 +60,7 @@
 1. Horace, *Epodes*, `urn:cts:latinLit:phi0893.phi003:`
 1. Horace, *Odes*, `urn:cts:latinLit:phi0893.phi001:`
 1. Horace, *Satires*, `urn:cts:latinLit:phi0893.phi004:`
+1. Lucan, *Pharsalia*, `urn:cts:latinLit:phi0917.phi001:`
 1. Nepos, *Viae*, `urn:cts:latinLit:phi0588.phi001:`	
 1. Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
 1. Quintilian, *Institutio Oratoria*, `urn:cts:latinLit:phi1002.phi001:`
@@ -121,9 +122,7 @@
 - Curtius Rufus, *Historiae Alexandri Magni*, `urn:cts:latinLit:phi0860.phi001:`
 - Florus, *Epitome Rerum Romanorum*, `urn:cts:latinLit:phi1242.phi001:`
 - Gellius, *Attic Nights*, `urn:cts:latinLit:phi1254.phi001:`
-
 - Juvenal, *Satires*, `urn:cts:latinLit:phi1276.phi001:`
-- Lucan, *Pharsalia*, `urn:cts:latinLit:phi0917.phi001:`
 - Ovid, *Amores*, `urn:cts:latinLit:phi0959.phi001:`
 - Ovid, *Ars Amatoria*, `urn:cts:latinLit:phi0959.phi004:`
 - Ovid, *Ex Ponto*, `urn:cts:latinLit:phi0959.phi009:`
