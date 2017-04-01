@@ -64,6 +64,10 @@
 1. Juvenal, *Satires*, `urn:cts:latinLit:phi1276.phi001:`
 1. Ovid, *Amores*, `urn:cts:latinLit:phi0959.phi001:`
 1. Ovid, *Ars Amatoria*, `urn:cts:latinLit:phi0959.phi004:`
+1. Ovid, *Medicamina Faciei Femineae*, `urn:cts:latinLit:phi0959.phi003:`
+1. Ovid, *Metamorphoses*, `urn:cts:latinLit:phi0959.phi006:`
+1. Ovid, *Remedia Amoris*, `urn:cts:latinLit:phi0959.phi005:`
+1. Ovid, *Tristia*, `urn:cts:latinLit:phi0959.phi008:`
 1. Nepos, *Viae*, `urn:cts:latinLit:phi0588.phi001:`	
 1. Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
 1. Quintilian, *Institutio Oratoria*, `urn:cts:latinLit:phi1002.phi001:`
@@ -125,10 +129,6 @@
 - Curtius Rufus, *Historiae Alexandri Magni*, `urn:cts:latinLit:phi0860.phi001:`
 - Florus, *Epitome Rerum Romanorum*, `urn:cts:latinLit:phi1242.phi001:`
 - Gellius, *Attic Nights*, `urn:cts:latinLit:phi1254.phi001:`
-- Ovid, *Medicamina Faciei Femineae*, `urn:cts:latinLit:phi0959.phi003:`
-- Ovid, *Metamorphoses*, `urn:cts:latinLit:phi0959.phi006:`
-- Ovid, *Remedia Amoris*, `urn:cts:latinLit:phi0959.phi005:`
-- Ovid, *Tristia*, `urn:cts:latinLit:phi0959.phi008:`
 - Pliny the Elder, *Naturalis Historia*, `urn:cts:latinLit:phi0978.phi001:`
 - Plautus, *Amphitruo*, `urn:cts:latinLit:phi0119.phi001:`
 - Plautus, *Asinaria*, `urn:cts:latinLit:phi0119.phi002:`
