@@ -63,6 +63,7 @@
 1. Lucan, *Pharsalia*, `urn:cts:latinLit:phi0917.phi001:`
 1. Juvenal, *Satires*, `urn:cts:latinLit:phi1276.phi001:`
 1. Ovid, *Amores*, `urn:cts:latinLit:phi0959.phi001:`
+1. Ovid, *Ars Amatoria*, `urn:cts:latinLit:phi0959.phi004:`
 1. Nepos, *Viae*, `urn:cts:latinLit:phi0588.phi001:`	
 1. Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
 1. Quintilian, *Institutio Oratoria*, `urn:cts:latinLit:phi1002.phi001:`
@@ -124,8 +125,6 @@
 - Curtius Rufus, *Historiae Alexandri Magni*, `urn:cts:latinLit:phi0860.phi001:`
 - Florus, *Epitome Rerum Romanorum*, `urn:cts:latinLit:phi1242.phi001:`
 - Gellius, *Attic Nights*, `urn:cts:latinLit:phi1254.phi001:`
-- Ovid, *Ars Amatoria*, `urn:cts:latinLit:phi0959.phi004:`
-- Ovid, *Fasti*, `urn:cts:latinLit:phi0959.phi007:`
 - Ovid, *Medicamina Faciei Femineae*, `urn:cts:latinLit:phi0959.phi003:`
 - Ovid, *Metamorphoses*, `urn:cts:latinLit:phi0959.phi006:`
 - Ovid, *Remedia Amoris*, `urn:cts:latinLit:phi0959.phi005:`
@@ -191,13 +190,14 @@
 
 ## Works with issues in their identifiers   
 
-### Works with odd spacing in citation
+### Works with odd spacing 
 
 - Cicero, *Academica*, `urn:cts:latinLit:phi0474.phi045:`
 - Cicero, *Brutus*, `urn:cts:latinLit:phi0474.phi059:`
 - Cicero, *Letters to and from Brutus*, `urn:cts:latinLit:phi0474.phi058:`
 - Cicero, *Lucullus*, `urn:cts:latinLit:phi0474.phi046:`
 - Ovid, *Ex Ponto*, `urn:cts:latinLit:phi0959.phi009:`
+- Ovid, *Fasti*, `urn:cts:latinLit:phi0959.phi007:`
 
 ## Works with mistakes in character sets
 - Cicero, *Paradoxa stoicorum ad M. Brutum*, `urn:cts:latinLit:phi0474.phi047:`
