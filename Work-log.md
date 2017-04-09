@@ -14,8 +14,8 @@
 1. Cicero, *De Inventione*, `urn:cts:latinLit:phi0474.phi036.omar:`
 1. Cicero, *De Divinatione*, `urn:cts:latinLit:phi0474.phi053.omar:`
 1. Cicero, *De Officiis*, `urn:cts:latinLit:phi0474.phi055.omar:`
-1. Cicero, *De Oratore*, `urn:cts:latinLit:phi0474.phi037:`
-1. Cicero, *De domo sua*, `urn:cts:latinLit:phi0474.phi020:`
+1. Cicero, *De Oratore*, `urn:cts:latinLit:phi0474.phi037.omar:`
+1. Cicero, *De domo sua*, `urn:cts:latinLit:phi0474.phi020.omar:`
 1. Cicero, *De haruspicum responso*, `urn:cts:latinLit:phi0474.phi021:`
 1. Cicero, *De Republica*, `urn:cts:latinLit:phi0474.phi043:`
 1. Cicero, *De imperio Cn. Pompei*, `urn:cts:latinLit:phi0474.phi009:`
