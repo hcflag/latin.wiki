@@ -2,7 +2,7 @@
 
 - Determining [what works appear in Tesserae](Cataloging-from-Tesserae-sources)
 
-## Work we have made citable and are verified 
+## Works we have made citable and are verified 
 1. Ammianus Marcellinus, *Rerum Gestatrum* `urn:cts:latinLit:stoa0023.stoa001.omar:`
 1. Caesar Augustus, *Res Gestae Divi Augusti*, `urn:cts:latinLit:phi1221.phi007.omar:`
 1. Caesar, *De Bello Gallico* `urn:cts:omar:phi0448.phi001.omar:`
