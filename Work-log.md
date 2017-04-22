@@ -2,8 +2,7 @@
 
 - Determining [what works appear in Tesserae](Cataloging-from-Tesserae-sources)
 
-## Works we have made citable
-
+## Work we have made citable and are verified 
 1. Ammianus Marcellinus, *Rerum Gestatrum* `urn:cts:latinLit:stoa0023.stoa001.omar:`
 1. Caesar Augustus, *Res Gestae Divi Augusti*, `urn:cts:latinLit:phi1221.phi007.omar:`
 1. Caesar, *De Bello Gallico* `urn:cts:omar:phi0448.phi001.omar:`
@@ -17,6 +16,19 @@
 1. Cicero, *De Oratore*, `urn:cts:latinLit:phi0474.phi037.omar:`
 1. Cicero, *De domo sua*, `urn:cts:latinLit:phi0474.phi020.omar:`
 1. Cicero, *De haruspicum responso*, `urn:cts:latinLit:phi0474.phi021:`
+1. Cicero, *Letters to Atticus*, `urn:cts:latinLit:phi0474.phi052.omar:`
+1. Livy, *Ab urbe condita*,`urn:cts:omar:phi0914.phi001.omar:`
+1. Nepos, *Viae*, `urn:cts:latinLit:phi0588.phi001.omar:`	
+1. Sallust, *Catilina* `urn:cts:omar:phi0631.phi001.omar:`
+1. Sallust, *Iugurtha* `urn:cts:omar:phi0631.phi002.omar:`
+1. Tacitus, *Annales* `urn:cts:latinLit:phi1351.phi005.omar`
+1. Tacitus, *Agricola* `urn:cts:latinLit:phi1351.phi001.omar`
+1. Tacitus, *Histories* `urn:cts:omar:phi1351.phi004.omar:`
+1. Tacitus, *Dialogus de Oratoribus* `urn:cts:omar:phi1351.phi003.omar:`
+1. Tacitus, *de Origine et Situ Germanorum Liber* `urn:cts:omar:phi1351.phi002.omar:`
+1. Valerius Maximus, *Facta et Dicta Memorabilia*, `urn:cts:latinLit:phi1038.phi001.omar:`
+
+## Works we have made citable
 1. Cicero, *De Republica*, `urn:cts:latinLit:phi0474.phi043:`
 1. Cicero, *De imperio Cn. Pompei*, `urn:cts:latinLit:phi0474.phi009:`
 1. Cicero, *In L. Pisonem*, `urn:cts:latinLit:phi0474.phi027:`
@@ -25,7 +37,6 @@
 1. Cicero, *Epistulae ad Familiares*, `urn:cts:latinLit:phi0474.phi056:`
 1. Cicero, *In Catilinam*, `urn:cts:latinLit:phi0474.phi013:`
 1. Cicero, *In Vatinium*, `urn:cts:latinLit:phi0474.phi023:`
-1. Cicero, *Letters to Atticus*, `urn:cts:latinLit:phi0474.phi052.omar:`
 1. Cicero, *Philippicae*, `urn:cts:latinLit:phi0474.phi035:`
 1. Cicero, *De Optimo Genere Oratorum*, `urn:cts:latinLit:phi0474.phi041:`
 1. Cicero, *De Partitione Oratore*, `urn:cts:latinLit:phi0474.phi038:`
@@ -60,7 +71,6 @@
 1. Horace, *Epodes*, `urn:cts:latinLit:phi0893.phi003:`
 1. Horace, *Odes*, `urn:cts:latinLit:phi0893.phi001:`
 1. Horace, *Satires*, `urn:cts:latinLit:phi0893.phi004:`
-1. Livy, *Ab urbe condita*,`urn:cts:omar:phi0914.phi001.omar:`
 1. Lucan, *Pharsalia*, `urn:cts:latinLit:phi0917.phi001:`
 1. Juvenal, *Satires*, `urn:cts:latinLit:phi1276.phi001:`
 1. Ovid, *Amores*, `urn:cts:latinLit:phi0959.phi001:`
@@ -69,20 +79,11 @@
 1. Ovid, *Metamorphoses*, `urn:cts:latinLit:phi0959.phi006:`
 1. Ovid, *Remedia Amoris*, `urn:cts:latinLit:phi0959.phi005:`
 1. Ovid, *Tristia*, `urn:cts:latinLit:phi0959.phi008:`
-1. Nepos, *Viae*, `urn:cts:latinLit:phi0588.phi001.omar:`	
 1. Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
 1. Quintilian, *Institutio Oratoria*, `urn:cts:latinLit:phi1002.phi001:`
-1. Sallust, *Catilina* `urn:cts:omar:phi0631.phi001.omar:`
-1. Sallust, *Iugurtha* `urn:cts:omar:phi0631.phi002.omar:`
 1. Scriptores Historiae Augustae, *Historia Augustua*, `urn:cts:latinLit:phi2331.phi001:`
 1. Suetonius, *De Vita Caesarum*, `urn:cts:latinLit:phi1348.phi001.omar:`
 1. Seneca, *Apocolocyntosis*, `urn:cts:latinLit:phi1017.phi011:`
-1. Tacitus, *Annales* `urn:cts:latinLit:phi1351.phi005.omar`
-1. Tacitus, *Agricola* `urn:cts:latinLit:phi1351.phi001.omar`
-1. Tacitus, *Histories* `urn:cts:omar:phi1351.phi004.omar:`
-1. Tacitus, *Dialogus de Oratoribus* `urn:cts:omar:phi1351.phi003.omar:`
-1. Tacitus, *de Origine et Situ Germanorum Liber* `urn:cts:omar:phi1351.phi002.omar:`
-1. Valerius Maximus, *Facta et Dicta Memorabilia*, `urn:cts:latinLit:phi1038.phi001.omar:`
 1. Vergil, *Aeneid*, `urn:cts:latinLit:phi0690.phi003:`
 1. Vergil, *Eclogues*, `urn:cts:latinLit:phi0690.phi001:`
 1. Vergil, *Georgics*, `urn:cts:latinLit:phi0690.phi002:`
