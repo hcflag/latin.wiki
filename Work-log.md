@@ -21,6 +21,7 @@
 1. Nepos, *Viae*, `urn:cts:latinLit:phi0588.phi001.omar:`	
 1. Sallust, *Catilina* `urn:cts:omar:phi0631.phi001.omar:`
 1. Sallust, *Iugurtha* `urn:cts:omar:phi0631.phi002.omar:`
+1. Suetonius, *De Vita Caesarum*, `urn:cts:latinLit:phi1348.phi001.omar:`
 1. Tacitus, *Annales* `urn:cts:latinLit:phi1351.phi005.omar`
 1. Tacitus, *Agricola* `urn:cts:latinLit:phi1351.phi001.omar`
 1. Tacitus, *Histories* `urn:cts:omar:phi1351.phi004.omar:`
@@ -82,7 +83,6 @@
 1. Pliny the Younger, *Letters*, `urn:cts:latinLit:phi1318.phi001:`
 1. Quintilian, *Institutio Oratoria*, `urn:cts:latinLit:phi1002.phi001:`
 1. Scriptores Historiae Augustae, *Historia Augustua*, `urn:cts:latinLit:phi2331.phi001:`
-1. Suetonius, *De Vita Caesarum*, `urn:cts:latinLit:phi1348.phi001.omar:`
 1. Seneca, *Apocolocyntosis*, `urn:cts:latinLit:phi1017.phi011:`
 1. Vergil, *Aeneid*, `urn:cts:latinLit:phi0690.phi003:`
 1. Vergil, *Eclogues*, `urn:cts:latinLit:phi0690.phi001:`
