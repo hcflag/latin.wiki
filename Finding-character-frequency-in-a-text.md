@@ -6,5 +6,5 @@ From the root directory of this repository:
 3. Run the histogram function, giving it the path to an edited file  as a String value, e.g.,
 
 
-    histo("edited/cataloged/tacitus.agricola.tsv")
+    `histo("edited/cataloged/tacitus.agricola.tsv")`
 
