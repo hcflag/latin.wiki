@@ -2,6 +2,14 @@
 
 - Determining [what works appear in Tesserae](Cataloging-from-Tesserae-sources)
 
+
+## Works that are Cataloged, Citable, Verified, and Have an Identified Character Set
+1. Tacitus, *Annales* `urn:cts:latinLit:phi1351.phi005.omar`
+1. Tacitus, *Agricola* `urn:cts:latinLit:phi1351.phi001.omar`
+1. Tacitus, *Histories* `urn:cts:omar:phi1351.phi004.omar:`
+1. Tacitus, *Dialogus de Oratoribus* `urn:cts:omar:phi1351.phi003.omar:`
+1. Tacitus, *de Origine et Situ Germanorum Liber* `urn:cts:omar:phi1351.phi002.omar:`
+
 ## Works we have made citable and are verified 
 1. Ammianus Marcellinus, *Rerum Gestatrum* `urn:cts:latinLit:stoa0023.stoa001.omar:`
 1. Caesar Augustus, *Res Gestae Divi Augusti*, `urn:cts:latinLit:phi1221.phi007.omar:`
@@ -22,11 +30,6 @@
 1. Sallust, *Catilina* `urn:cts:omar:phi0631.phi001.omar:`
 1. Sallust, *Iugurtha* `urn:cts:omar:phi0631.phi002.omar:`
 1. Suetonius, *De Vita Caesarum*, `urn:cts:latinLit:phi1348.phi001.omar:`
-1. Tacitus, *Annales* `urn:cts:latinLit:phi1351.phi005.omar`
-1. Tacitus, *Agricola* `urn:cts:latinLit:phi1351.phi001.omar`
-1. Tacitus, *Histories* `urn:cts:omar:phi1351.phi004.omar:`
-1. Tacitus, *Dialogus de Oratoribus* `urn:cts:omar:phi1351.phi003.omar:`
-1. Tacitus, *de Origine et Situ Germanorum Liber* `urn:cts:omar:phi1351.phi002.omar:`
 1. Valerius Maximus, *Facta et Dicta Memorabilia*, `urn:cts:latinLit:phi1038.phi001.omar:`
 
 ## Works we have made citable
@@ -121,6 +124,7 @@
 - Boethius, *Quomodo Substantiae in Eo Quod Sint Bonae Sint Cum Non Sint Substanialia Bona*, `urn:cts:latinLit:stoa0058.stoa003:`
 - Boethius, *Quomodo Trinitas Unus Deus Ac Non Tres Dii (De Trinitate)*, `urn:cts:latinLit:stoa0058.stoa025:`
 - Boethius, *Utrum Pater Et Filius Ac Spiritus Sanctus De Divinitate Substantiali ter Praedicentur Liber*, `urn:cts:latinLit:stoa0058.stoa028:`
+- Cicero, *Paradoxa stoicorum ad M. Brutum*, `urn:cts:latinLit:phi0474.phi047:`
 - Catullus, *Carmina*, `urn:cts:latinLit:phi0472.phi001:`
 - Celsus, *De Medicina*, `urn:cts:latinLit:phi0836.phi002`
 - Cicero, *Pro Scauro*, `urn:cts:latinLit:phi0474.phi029:`
@@ -192,7 +196,7 @@
 
 ## Works with issues in their identifiers   
 
-### Works with odd spacing 
+### Works with odd spacing issues 
 
 - Cicero, *Academica*, `urn:cts:latinLit:phi0474.phi045:`
 - Cicero, *Brutus*, `urn:cts:latinLit:phi0474.phi059:`
@@ -200,10 +204,6 @@
 - Cicero, *Lucullus*, `urn:cts:latinLit:phi0474.phi046:`
 - Ovid, *Ex Ponto*, `urn:cts:latinLit:phi0959.phi009:`
 - Ovid, *Fasti*, `urn:cts:latinLit:phi0959.phi007:`
-
-## Works with mistakes in character sets
-- Cicero, *Paradoxa stoicorum ad M. Brutum*, `urn:cts:latinLit:phi0474.phi047:`
-
 
 
 ## Editorial Decisions
