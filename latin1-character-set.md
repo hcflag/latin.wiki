@@ -13,6 +13,12 @@
 ## Editorial characters
 `†` is an editorial marking which signals a corruption of the text
 
-`*` is a mark for a lacuna 
+`*` is a mark for a lacuna
 
-`-` divides a word that cannot fit on the end of the line of a physical edition 
+`[]` is a mark indicating that the editor believes this section needs to expunged
+
+`〈〉` is a mark for an abbreviation that should be expanded
+
+
+
+
