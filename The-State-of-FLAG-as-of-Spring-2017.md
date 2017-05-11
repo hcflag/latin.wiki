@@ -36,8 +36,8 @@ The character set for all the works above has been identified as: `urn:cite2:fla
 1. Valerius Maximus, *Facta et Dicta Memorabilia*, `urn:cts:latinLit:phi1038.phi001.omar:`
 
 * Total Number of Citable Nodes: 33,868
-* Total Number of Words: 1,294,447 
-* Total Number of Characters: 10,354,372
+* Total Number of Words: 1,260,580 
+* Total Number of Characters: 8,938,320
 
 ### Cataloged but not yet citable
 - Apuleius, *Flordia*, `urn:cts:latinLit:phi1212.phi003:`
