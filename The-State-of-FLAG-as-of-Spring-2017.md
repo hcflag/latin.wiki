@@ -1,15 +1,15 @@
 ## The following is the *res gestae* of the HC FLAG project as of May, 2017.
 
 ### Works that are Cataloged, Citable, Verified, and Have an Identified Character Set
-1. Tacitus, *Annales* `urn:cts:latinLit:phi1351.phi005.omar` Number of citable Nodes: 721, Number of Words: 89614, Number of Characters: 692678 
-1. Tacitus, *Agricola* `urn:cts:latinLit:phi1351.phi001.omar`Number of citable Nodes: 212, Number of Words: 6949, Number of Characters: 58716
-1. Tacitus, *Histories* `urn:cts:omar:phi1351.phi004.omar:`Number of citable Nodes: 389, Number of Words: 51870, Number of Characters: 402820 
-1. Tacitus, *Dialogus de Oratoribus* `urn:cts:omar:phi1351.phi003.omar:`Number of citable Nodes: 226, Number of Words: 9536, Number of Characters: 73785 
-1. Tacitus, *de Origine et Situ Germanorum Liber* `urn:cts:omar:phi1351.phi002.omar:`Number of citable Nodes: 185, Number of Words: 5698, Number of Characters: 46640
+1. Tacitus, *Annales* `urn:cts:latinLit:phi1351.phi005.omar` Number of citable Nodes: 721, Number of Words: 88,817, Number of Characters: 661,919
+1. Tacitus, *Agricola* `urn:cts:latinLit:phi1351.phi001.omar`Number of citable Nodes: 212, Number of Words: 6,737, Number of Characters: 49,853
+1. Tacitus, *Histories* `urn:cts:omar:phi1351.phi004.omar:`Number of citable Nodes: 389, Number of Words: 51,481, Number of Characters: 388,081 
+1. Tacitus, *Dialogus de Oratoribus* `urn:cts:omar:phi1351.phi003.omar:`Number of citable Nodes: 226, Number of Words: 9,310 Number of Characters: 65,235 
+1. Tacitus, *de Origine et Situ Germanorum Liber* `urn:cts:omar:phi1351.phi002.omar:`Number of citable Nodes: 185, Number of Words: 5,513, Number of Characters: 39,646
 
 * Total Number of Citable Nodes: 1,733
-* Total Number of Words: 163,591 
-* Total Number of Characters: 1,274,411
+* Total Number of Words: 161,858
+* Total Number of Characters: 1,204,734
 
 The character set for all the works above has been identified as: `urn:cite2:flag:charsets:latin1:`
 
